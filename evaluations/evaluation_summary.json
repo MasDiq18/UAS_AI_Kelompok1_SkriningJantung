@@ -1,0 +1,14 @@
+{
+  "selected_model": "Random Forest (tuned)",
+  "selected_threshold": 0.4538594704142036,
+  "target_recall": 0.85,
+  "test_recall": 0.8235294117647058,
+  "test_precision": 0.8,
+  "test_f1": 0.8115942028985508,
+  "test_roc_auc": 0.8658536585365854,
+  "test_pr_auc": 0.8776557121098343,
+  "test_brier_score": 0.14382103549753855,
+  "test_false_negatives": 18,
+  "test_false_positives": 21,
+  "target_recall_achieved_on_test": false
+}

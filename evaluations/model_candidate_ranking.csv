@@ -1,0 +1,13 @@
+scenario,model,roc_auc_mean,roc_auc_std
+Skrining,Dummy,0.5,0.0
+Skrining,Logistic Regression,0.8546228879020207,0.022526450085145124
+Skrining,Random Forest,0.842255211415103,0.04220087064429855
+Skrining,Gradient Boosting,0.835347541146999,0.040707145703132316
+Skrining,Random Forest (tuned),0.8553422277812522,0.033263584462914504
+Skrining,Gradient Boosting (tuned),0.8520360929846025,0.0321096775018824
+Klinis penuh,Dummy,0.5,0.0
+Klinis penuh,Logistic Regression,0.9038723416501193,0.013095784991158448
+Klinis penuh,Random Forest,0.8970538825823379,0.022733102560784556
+Klinis penuh,Gradient Boosting,0.8897311801918848,0.017859999152833025
+Klinis penuh,Random Forest (tuned),0.898599868464367,0.020118804679495658
+Klinis penuh,Gradient Boosting (tuned),0.8950692667765839,0.021141493111610815
