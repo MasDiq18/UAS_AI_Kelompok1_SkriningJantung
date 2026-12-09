@@ -1,0 +1,68 @@
+{
+    "dataset_name": "Heart Disease",
+    "repository": "UCI Machine Learning Repository",
+    "dataset_id": 45,
+    "dataset_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "archive_url": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+    "doi": "https://doi.org/10.24432/C52P4X",
+    "license": "CC BY 4.0 (verify against current UCI metadata when submitting)",
+    "downloaded_at_utc": "2026-12-08T06:44:01.818961+00:00",
+    "archive_sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+    "cohorts": [
+        {
+            "source_site": "Cleveland",
+            "source_file": "processed.cleveland.data",
+            "rows_loaded": 303,
+            "columns_loaded": 14
+        },
+        {
+            "source_site": "Hungary",
+            "source_file": "processed.hungarian.data",
+            "rows_loaded": 294,
+            "columns_loaded": 14
+        },
+        {
+            "source_site": "Switzerland",
+            "source_file": "processed.switzerland.data",
+            "rows_loaded": 123,
+            "columns_loaded": 14
+        },
+        {
+            "source_site": "VA Long Beach",
+            "source_file": "processed.va.data",
+            "rows_loaded": 200,
+            "columns_loaded": 14
+        }
+    ],
+    "total_rows_loaded": 920,
+    "columns": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "num"
+    ],
+    "target_definition": {
+        "original_target": "num",
+        "binary_target": "0 if num == 0; 1 if num > 0; missing if num is missing"
+    },
+    "processing_notes": [
+        "Downloaded from official UCI archive URL.",
+        "Four processed cohort files were concatenated.",
+        "Question-mark and empty-string markers were mapped to missing values.",
+        "Source metadata columns were added.",
+        "No rows were removed.",
+        "No duplicate rows were removed.",
+        "No missing values were imputed.",
+        "No feature scaling or encoding was performed."
+    ]
+}
