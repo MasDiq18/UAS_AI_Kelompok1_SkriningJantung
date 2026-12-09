@@ -1,0 +1,921 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,num,source_site,source_file,source_row_number,target_binary
+63.0,1.0,1.0,145.0,233.0,1.0,2.0,150.0,0.0,2.3,3.0,0.0,6.0,0,Cleveland,processed.cleveland.data,1,0.0
+67.0,1.0,4.0,160.0,286.0,0.0,2.0,108.0,1.0,1.5,2.0,3.0,3.0,2,Cleveland,processed.cleveland.data,2,1.0
+67.0,1.0,4.0,120.0,229.0,0.0,2.0,129.0,1.0,2.6,2.0,2.0,7.0,1,Cleveland,processed.cleveland.data,3,1.0
+37.0,1.0,3.0,130.0,250.0,0.0,0.0,187.0,0.0,3.5,3.0,0.0,3.0,0,Cleveland,processed.cleveland.data,4,0.0
+41.0,0.0,2.0,130.0,204.0,0.0,2.0,172.0,0.0,1.4,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,5,0.0
+56.0,1.0,2.0,120.0,236.0,0.0,0.0,178.0,0.0,0.8,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,6,0.0
+62.0,0.0,4.0,140.0,268.0,0.0,2.0,160.0,0.0,3.6,3.0,2.0,3.0,3,Cleveland,processed.cleveland.data,7,1.0
+57.0,0.0,4.0,120.0,354.0,0.0,0.0,163.0,1.0,0.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,8,0.0
+63.0,1.0,4.0,130.0,254.0,0.0,2.0,147.0,0.0,1.4,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,9,1.0
+53.0,1.0,4.0,140.0,203.0,1.0,2.0,155.0,1.0,3.1,3.0,0.0,7.0,1,Cleveland,processed.cleveland.data,10,1.0
+57.0,1.0,4.0,140.0,192.0,0.0,0.0,148.0,0.0,0.4,2.0,0.0,6.0,0,Cleveland,processed.cleveland.data,11,0.0
+56.0,0.0,2.0,140.0,294.0,0.0,2.0,153.0,0.0,1.3,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,12,0.0
+56.0,1.0,3.0,130.0,256.0,1.0,2.0,142.0,1.0,0.6,2.0,1.0,6.0,2,Cleveland,processed.cleveland.data,13,1.0
+44.0,1.0,2.0,120.0,263.0,0.0,0.0,173.0,0.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,14,0.0
+52.0,1.0,3.0,172.0,199.0,1.0,0.0,162.0,0.0,0.5,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,15,0.0
+57.0,1.0,3.0,150.0,168.0,0.0,0.0,174.0,0.0,1.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,16,0.0
+48.0,1.0,2.0,110.0,229.0,0.0,0.0,168.0,0.0,1.0,3.0,0.0,7.0,1,Cleveland,processed.cleveland.data,17,1.0
+54.0,1.0,4.0,140.0,239.0,0.0,0.0,160.0,0.0,1.2,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,18,0.0
+48.0,0.0,3.0,130.0,275.0,0.0,0.0,139.0,0.0,0.2,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,19,0.0
+49.0,1.0,2.0,130.0,266.0,0.0,0.0,171.0,0.0,0.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,20,0.0
+64.0,1.0,1.0,110.0,211.0,0.0,2.0,144.0,1.0,1.8,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,21,0.0
+58.0,0.0,1.0,150.0,283.0,1.0,2.0,162.0,0.0,1.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,22,0.0
+58.0,1.0,2.0,120.0,284.0,0.0,2.0,160.0,0.0,1.8,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,23,1.0
+58.0,1.0,3.0,132.0,224.0,0.0,2.0,173.0,0.0,3.2,1.0,2.0,7.0,3,Cleveland,processed.cleveland.data,24,1.0
+60.0,1.0,4.0,130.0,206.0,0.0,2.0,132.0,1.0,2.4,2.0,2.0,7.0,4,Cleveland,processed.cleveland.data,25,1.0
+50.0,0.0,3.0,120.0,219.0,0.0,0.0,158.0,0.0,1.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,26,0.0
+58.0,0.0,3.0,120.0,340.0,0.0,0.0,172.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,27,0.0
+66.0,0.0,1.0,150.0,226.0,0.0,0.0,114.0,0.0,2.6,3.0,0.0,3.0,0,Cleveland,processed.cleveland.data,28,0.0
+43.0,1.0,4.0,150.0,247.0,0.0,0.0,171.0,0.0,1.5,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,29,0.0
+40.0,1.0,4.0,110.0,167.0,0.0,2.0,114.0,1.0,2.0,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,30,1.0
+69.0,0.0,1.0,140.0,239.0,0.0,0.0,151.0,0.0,1.8,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,31,0.0
+60.0,1.0,4.0,117.0,230.0,1.0,0.0,160.0,1.0,1.4,1.0,2.0,7.0,2,Cleveland,processed.cleveland.data,32,1.0
+64.0,1.0,3.0,140.0,335.0,0.0,0.0,158.0,0.0,0.0,1.0,0.0,3.0,1,Cleveland,processed.cleveland.data,33,1.0
+59.0,1.0,4.0,135.0,234.0,0.0,0.0,161.0,0.0,0.5,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,34,0.0
+44.0,1.0,3.0,130.0,233.0,0.0,0.0,179.0,1.0,0.4,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,35,0.0
+42.0,1.0,4.0,140.0,226.0,0.0,0.0,178.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,36,0.0
+43.0,1.0,4.0,120.0,177.0,0.0,2.0,120.0,1.0,2.5,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,37,1.0
+57.0,1.0,4.0,150.0,276.0,0.0,2.0,112.0,1.0,0.6,2.0,1.0,6.0,1,Cleveland,processed.cleveland.data,38,1.0
+55.0,1.0,4.0,132.0,353.0,0.0,0.0,132.0,1.0,1.2,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,39,1.0
+61.0,1.0,3.0,150.0,243.0,1.0,0.0,137.0,1.0,1.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,40,0.0
+65.0,0.0,4.0,150.0,225.0,0.0,2.0,114.0,0.0,1.0,2.0,3.0,7.0,4,Cleveland,processed.cleveland.data,41,1.0
+40.0,1.0,1.0,140.0,199.0,0.0,0.0,178.0,1.0,1.4,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,42,0.0
+71.0,0.0,2.0,160.0,302.0,0.0,0.0,162.0,0.0,0.4,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,43,0.0
+59.0,1.0,3.0,150.0,212.0,1.0,0.0,157.0,0.0,1.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,44,0.0
+61.0,0.0,4.0,130.0,330.0,0.0,2.0,169.0,0.0,0.0,1.0,0.0,3.0,1,Cleveland,processed.cleveland.data,45,1.0
+58.0,1.0,3.0,112.0,230.0,0.0,2.0,165.0,0.0,2.5,2.0,1.0,7.0,4,Cleveland,processed.cleveland.data,46,1.0
+51.0,1.0,3.0,110.0,175.0,0.0,0.0,123.0,0.0,0.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,47,0.0
+50.0,1.0,4.0,150.0,243.0,0.0,2.0,128.0,0.0,2.6,2.0,0.0,7.0,4,Cleveland,processed.cleveland.data,48,1.0
+65.0,0.0,3.0,140.0,417.0,1.0,2.0,157.0,0.0,0.8,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,49,0.0
+53.0,1.0,3.0,130.0,197.0,1.0,2.0,152.0,0.0,1.2,3.0,0.0,3.0,0,Cleveland,processed.cleveland.data,50,0.0
+41.0,0.0,2.0,105.0,198.0,0.0,0.0,168.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,51,0.0
+65.0,1.0,4.0,120.0,177.0,0.0,0.0,140.0,0.0,0.4,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,52,0.0
+44.0,1.0,4.0,112.0,290.0,0.0,2.0,153.0,0.0,0.0,1.0,1.0,3.0,2,Cleveland,processed.cleveland.data,53,1.0
+44.0,1.0,2.0,130.0,219.0,0.0,2.0,188.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,54,0.0
+60.0,1.0,4.0,130.0,253.0,0.0,0.0,144.0,1.0,1.4,1.0,1.0,7.0,1,Cleveland,processed.cleveland.data,55,1.0
+54.0,1.0,4.0,124.0,266.0,0.0,2.0,109.0,1.0,2.2,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,56,1.0
+50.0,1.0,3.0,140.0,233.0,0.0,0.0,163.0,0.0,0.6,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,57,1.0
+41.0,1.0,4.0,110.0,172.0,0.0,2.0,158.0,0.0,0.0,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,58,1.0
+54.0,1.0,3.0,125.0,273.0,0.0,2.0,152.0,0.0,0.5,3.0,1.0,3.0,0,Cleveland,processed.cleveland.data,59,0.0
+51.0,1.0,1.0,125.0,213.0,0.0,2.0,125.0,1.0,1.4,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,60,0.0
+51.0,0.0,4.0,130.0,305.0,0.0,0.0,142.0,1.0,1.2,2.0,0.0,7.0,2,Cleveland,processed.cleveland.data,61,1.0
+46.0,0.0,3.0,142.0,177.0,0.0,2.0,160.0,1.0,1.4,3.0,0.0,3.0,0,Cleveland,processed.cleveland.data,62,0.0
+58.0,1.0,4.0,128.0,216.0,0.0,2.0,131.0,1.0,2.2,2.0,3.0,7.0,1,Cleveland,processed.cleveland.data,63,1.0
+54.0,0.0,3.0,135.0,304.0,1.0,0.0,170.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,64,0.0
+54.0,1.0,4.0,120.0,188.0,0.0,0.0,113.0,0.0,1.4,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,65,1.0
+60.0,1.0,4.0,145.0,282.0,0.0,2.0,142.0,1.0,2.8,2.0,2.0,7.0,2,Cleveland,processed.cleveland.data,66,1.0
+60.0,1.0,3.0,140.0,185.0,0.0,2.0,155.0,0.0,3.0,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,67,1.0
+54.0,1.0,3.0,150.0,232.0,0.0,2.0,165.0,0.0,1.6,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,68,0.0
+59.0,1.0,4.0,170.0,326.0,0.0,2.0,140.0,1.0,3.4,3.0,0.0,7.0,2,Cleveland,processed.cleveland.data,69,1.0
+46.0,1.0,3.0,150.0,231.0,0.0,0.0,147.0,0.0,3.6,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,70,1.0
+65.0,0.0,3.0,155.0,269.0,0.0,0.0,148.0,0.0,0.8,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,71,0.0
+67.0,1.0,4.0,125.0,254.0,1.0,0.0,163.0,0.0,0.2,2.0,2.0,7.0,3,Cleveland,processed.cleveland.data,72,1.0
+62.0,1.0,4.0,120.0,267.0,0.0,0.0,99.0,1.0,1.8,2.0,2.0,7.0,1,Cleveland,processed.cleveland.data,73,1.0
+65.0,1.0,4.0,110.0,248.0,0.0,2.0,158.0,0.0,0.6,1.0,2.0,6.0,1,Cleveland,processed.cleveland.data,74,1.0
+44.0,1.0,4.0,110.0,197.0,0.0,2.0,177.0,0.0,0.0,1.0,1.0,3.0,1,Cleveland,processed.cleveland.data,75,1.0
+65.0,0.0,3.0,160.0,360.0,0.0,2.0,151.0,0.0,0.8,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,76,0.0
+60.0,1.0,4.0,125.0,258.0,0.0,2.0,141.0,1.0,2.8,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,77,1.0
+51.0,0.0,3.0,140.0,308.0,0.0,2.0,142.0,0.0,1.5,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,78,0.0
+48.0,1.0,2.0,130.0,245.0,0.0,2.0,180.0,0.0,0.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,79,0.0
+58.0,1.0,4.0,150.0,270.0,0.0,2.0,111.0,1.0,0.8,1.0,0.0,7.0,3,Cleveland,processed.cleveland.data,80,1.0
+45.0,1.0,4.0,104.0,208.0,0.0,2.0,148.0,1.0,3.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,81,0.0
+53.0,0.0,4.0,130.0,264.0,0.0,2.0,143.0,0.0,0.4,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,82,0.0
+39.0,1.0,3.0,140.0,321.0,0.0,2.0,182.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,83,0.0
+68.0,1.0,3.0,180.0,274.0,1.0,2.0,150.0,1.0,1.6,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,84,1.0
+52.0,1.0,2.0,120.0,325.0,0.0,0.0,172.0,0.0,0.2,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,85,0.0
+44.0,1.0,3.0,140.0,235.0,0.0,2.0,180.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,86,0.0
+47.0,1.0,3.0,138.0,257.0,0.0,2.0,156.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,87,0.0
+53.0,0.0,3.0,128.0,216.0,0.0,2.0,115.0,0.0,0.0,1.0,0.0,,0,Cleveland,processed.cleveland.data,88,0.0
+53.0,0.0,4.0,138.0,234.0,0.0,2.0,160.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,89,0.0
+51.0,0.0,3.0,130.0,256.0,0.0,2.0,149.0,0.0,0.5,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,90,0.0
+66.0,1.0,4.0,120.0,302.0,0.0,2.0,151.0,0.0,0.4,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,91,0.0
+62.0,0.0,4.0,160.0,164.0,0.0,2.0,145.0,0.0,6.2,3.0,3.0,7.0,3,Cleveland,processed.cleveland.data,92,1.0
+62.0,1.0,3.0,130.0,231.0,0.0,0.0,146.0,0.0,1.8,2.0,3.0,7.0,0,Cleveland,processed.cleveland.data,93,0.0
+44.0,0.0,3.0,108.0,141.0,0.0,0.0,175.0,0.0,0.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,94,0.0
+63.0,0.0,3.0,135.0,252.0,0.0,2.0,172.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,95,0.0
+52.0,1.0,4.0,128.0,255.0,0.0,0.0,161.0,1.0,0.0,1.0,1.0,7.0,1,Cleveland,processed.cleveland.data,96,1.0
+59.0,1.0,4.0,110.0,239.0,0.0,2.0,142.0,1.0,1.2,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,97,1.0
+60.0,0.0,4.0,150.0,258.0,0.0,2.0,157.0,0.0,2.6,2.0,2.0,7.0,3,Cleveland,processed.cleveland.data,98,1.0
+52.0,1.0,2.0,134.0,201.0,0.0,0.0,158.0,0.0,0.8,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,99,0.0
+48.0,1.0,4.0,122.0,222.0,0.0,2.0,186.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,100,0.0
+45.0,1.0,4.0,115.0,260.0,0.0,2.0,185.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,101,0.0
+34.0,1.0,1.0,118.0,182.0,0.0,2.0,174.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,102,0.0
+57.0,0.0,4.0,128.0,303.0,0.0,2.0,159.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,103,0.0
+71.0,0.0,3.0,110.0,265.0,1.0,2.0,130.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,104,0.0
+49.0,1.0,3.0,120.0,188.0,0.0,0.0,139.0,0.0,2.0,2.0,3.0,7.0,3,Cleveland,processed.cleveland.data,105,1.0
+54.0,1.0,2.0,108.0,309.0,0.0,0.0,156.0,0.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,106,0.0
+59.0,1.0,4.0,140.0,177.0,0.0,0.0,162.0,1.0,0.0,1.0,1.0,7.0,2,Cleveland,processed.cleveland.data,107,1.0
+57.0,1.0,3.0,128.0,229.0,0.0,2.0,150.0,0.0,0.4,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,108,1.0
+61.0,1.0,4.0,120.0,260.0,0.0,0.0,140.0,1.0,3.6,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,109,1.0
+39.0,1.0,4.0,118.0,219.0,0.0,0.0,140.0,0.0,1.2,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,110,1.0
+61.0,0.0,4.0,145.0,307.0,0.0,2.0,146.0,1.0,1.0,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,111,1.0
+56.0,1.0,4.0,125.0,249.0,1.0,2.0,144.0,1.0,1.2,2.0,1.0,3.0,1,Cleveland,processed.cleveland.data,112,1.0
+52.0,1.0,1.0,118.0,186.0,0.0,2.0,190.0,0.0,0.0,2.0,0.0,6.0,0,Cleveland,processed.cleveland.data,113,0.0
+43.0,0.0,4.0,132.0,341.0,1.0,2.0,136.0,1.0,3.0,2.0,0.0,7.0,2,Cleveland,processed.cleveland.data,114,1.0
+62.0,0.0,3.0,130.0,263.0,0.0,0.0,97.0,0.0,1.2,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,115,1.0
+41.0,1.0,2.0,135.0,203.0,0.0,0.0,132.0,0.0,0.0,2.0,0.0,6.0,0,Cleveland,processed.cleveland.data,116,0.0
+58.0,1.0,3.0,140.0,211.0,1.0,2.0,165.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,117,0.0
+35.0,0.0,4.0,138.0,183.0,0.0,0.0,182.0,0.0,1.4,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,118,0.0
+63.0,1.0,4.0,130.0,330.0,1.0,2.0,132.0,1.0,1.8,1.0,3.0,7.0,3,Cleveland,processed.cleveland.data,119,1.0
+65.0,1.0,4.0,135.0,254.0,0.0,2.0,127.0,0.0,2.8,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,120,1.0
+48.0,1.0,4.0,130.0,256.0,1.0,2.0,150.0,1.0,0.0,1.0,2.0,7.0,3,Cleveland,processed.cleveland.data,121,1.0
+63.0,0.0,4.0,150.0,407.0,0.0,2.0,154.0,0.0,4.0,2.0,3.0,7.0,4,Cleveland,processed.cleveland.data,122,1.0
+51.0,1.0,3.0,100.0,222.0,0.0,0.0,143.0,1.0,1.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,123,0.0
+55.0,1.0,4.0,140.0,217.0,0.0,0.0,111.0,1.0,5.6,3.0,0.0,7.0,3,Cleveland,processed.cleveland.data,124,1.0
+65.0,1.0,1.0,138.0,282.0,1.0,2.0,174.0,0.0,1.4,2.0,1.0,3.0,1,Cleveland,processed.cleveland.data,125,1.0
+45.0,0.0,2.0,130.0,234.0,0.0,2.0,175.0,0.0,0.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,126,0.0
+56.0,0.0,4.0,200.0,288.0,1.0,2.0,133.0,1.0,4.0,3.0,2.0,7.0,3,Cleveland,processed.cleveland.data,127,1.0
+54.0,1.0,4.0,110.0,239.0,0.0,0.0,126.0,1.0,2.8,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,128,1.0
+44.0,1.0,2.0,120.0,220.0,0.0,0.0,170.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,129,0.0
+62.0,0.0,4.0,124.0,209.0,0.0,0.0,163.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,130,0.0
+54.0,1.0,3.0,120.0,258.0,0.0,2.0,147.0,0.0,0.4,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,131,0.0
+51.0,1.0,3.0,94.0,227.0,0.0,0.0,154.0,1.0,0.0,1.0,1.0,7.0,0,Cleveland,processed.cleveland.data,132,0.0
+29.0,1.0,2.0,130.0,204.0,0.0,2.0,202.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,133,0.0
+51.0,1.0,4.0,140.0,261.0,0.0,2.0,186.0,1.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,134,0.0
+43.0,0.0,3.0,122.0,213.0,0.0,0.0,165.0,0.0,0.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,135,0.0
+55.0,0.0,2.0,135.0,250.0,0.0,2.0,161.0,0.0,1.4,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,136,0.0
+70.0,1.0,4.0,145.0,174.0,0.0,0.0,125.0,1.0,2.6,3.0,0.0,7.0,4,Cleveland,processed.cleveland.data,137,1.0
+62.0,1.0,2.0,120.0,281.0,0.0,2.0,103.0,0.0,1.4,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,138,1.0
+35.0,1.0,4.0,120.0,198.0,0.0,0.0,130.0,1.0,1.6,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,139,1.0
+51.0,1.0,3.0,125.0,245.0,1.0,2.0,166.0,0.0,2.4,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,140,0.0
+59.0,1.0,2.0,140.0,221.0,0.0,0.0,164.0,1.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,141,0.0
+59.0,1.0,1.0,170.0,288.0,0.0,2.0,159.0,0.0,0.2,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,142,1.0
+52.0,1.0,2.0,128.0,205.0,1.0,0.0,184.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,143,0.0
+64.0,1.0,3.0,125.0,309.0,0.0,0.0,131.0,1.0,1.8,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,144,1.0
+58.0,1.0,3.0,105.0,240.0,0.0,2.0,154.0,1.0,0.6,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,145,0.0
+47.0,1.0,3.0,108.0,243.0,0.0,0.0,152.0,0.0,0.0,1.0,0.0,3.0,1,Cleveland,processed.cleveland.data,146,1.0
+57.0,1.0,4.0,165.0,289.0,1.0,2.0,124.0,0.0,1.0,2.0,3.0,7.0,4,Cleveland,processed.cleveland.data,147,1.0
+41.0,1.0,3.0,112.0,250.0,0.0,0.0,179.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,148,0.0
+45.0,1.0,2.0,128.0,308.0,0.0,2.0,170.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,149,0.0
+60.0,0.0,3.0,102.0,318.0,0.0,0.0,160.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,150,0.0
+52.0,1.0,1.0,152.0,298.0,1.0,0.0,178.0,0.0,1.2,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,151,0.0
+42.0,0.0,4.0,102.0,265.0,0.0,2.0,122.0,0.0,0.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,152,0.0
+67.0,0.0,3.0,115.0,564.0,0.0,2.0,160.0,0.0,1.6,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,153,0.0
+55.0,1.0,4.0,160.0,289.0,0.0,2.0,145.0,1.0,0.8,2.0,1.0,7.0,4,Cleveland,processed.cleveland.data,154,1.0
+64.0,1.0,4.0,120.0,246.0,0.0,2.0,96.0,1.0,2.2,3.0,1.0,3.0,3,Cleveland,processed.cleveland.data,155,1.0
+70.0,1.0,4.0,130.0,322.0,0.0,2.0,109.0,0.0,2.4,2.0,3.0,3.0,1,Cleveland,processed.cleveland.data,156,1.0
+51.0,1.0,4.0,140.0,299.0,0.0,0.0,173.0,1.0,1.6,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,157,1.0
+58.0,1.0,4.0,125.0,300.0,0.0,2.0,171.0,0.0,0.0,1.0,2.0,7.0,1,Cleveland,processed.cleveland.data,158,1.0
+60.0,1.0,4.0,140.0,293.0,0.0,2.0,170.0,0.0,1.2,2.0,2.0,7.0,2,Cleveland,processed.cleveland.data,159,1.0
+68.0,1.0,3.0,118.0,277.0,0.0,0.0,151.0,0.0,1.0,1.0,1.0,7.0,0,Cleveland,processed.cleveland.data,160,0.0
+46.0,1.0,2.0,101.0,197.0,1.0,0.0,156.0,0.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,161,0.0
+77.0,1.0,4.0,125.0,304.0,0.0,2.0,162.0,1.0,0.0,1.0,3.0,3.0,4,Cleveland,processed.cleveland.data,162,1.0
+54.0,0.0,3.0,110.0,214.0,0.0,0.0,158.0,0.0,1.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,163,0.0
+58.0,0.0,4.0,100.0,248.0,0.0,2.0,122.0,0.0,1.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,164,0.0
+48.0,1.0,3.0,124.0,255.0,1.0,0.0,175.0,0.0,0.0,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,165,0.0
+57.0,1.0,4.0,132.0,207.0,0.0,0.0,168.0,1.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,166,0.0
+52.0,1.0,3.0,138.0,223.0,0.0,0.0,169.0,0.0,0.0,1.0,,3.0,0,Cleveland,processed.cleveland.data,167,0.0
+54.0,0.0,2.0,132.0,288.0,1.0,2.0,159.0,1.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,168,0.0
+35.0,1.0,4.0,126.0,282.0,0.0,2.0,156.0,1.0,0.0,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,169,1.0
+45.0,0.0,2.0,112.0,160.0,0.0,0.0,138.0,0.0,0.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,170,0.0
+70.0,1.0,3.0,160.0,269.0,0.0,0.0,112.0,1.0,2.9,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,171,1.0
+53.0,1.0,4.0,142.0,226.0,0.0,2.0,111.0,1.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,172,0.0
+59.0,0.0,4.0,174.0,249.0,0.0,0.0,143.0,1.0,0.0,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,173,1.0
+62.0,0.0,4.0,140.0,394.0,0.0,2.0,157.0,0.0,1.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,174,0.0
+64.0,1.0,4.0,145.0,212.0,0.0,2.0,132.0,0.0,2.0,2.0,2.0,6.0,4,Cleveland,processed.cleveland.data,175,1.0
+57.0,1.0,4.0,152.0,274.0,0.0,0.0,88.0,1.0,1.2,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,176,1.0
+52.0,1.0,4.0,108.0,233.0,1.0,0.0,147.0,0.0,0.1,1.0,3.0,7.0,0,Cleveland,processed.cleveland.data,177,0.0
+56.0,1.0,4.0,132.0,184.0,0.0,2.0,105.0,1.0,2.1,2.0,1.0,6.0,1,Cleveland,processed.cleveland.data,178,1.0
+43.0,1.0,3.0,130.0,315.0,0.0,0.0,162.0,0.0,1.9,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,179,0.0
+53.0,1.0,3.0,130.0,246.0,1.0,2.0,173.0,0.0,0.0,1.0,3.0,3.0,0,Cleveland,processed.cleveland.data,180,0.0
+48.0,1.0,4.0,124.0,274.0,0.0,2.0,166.0,0.0,0.5,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,181,1.0
+56.0,0.0,4.0,134.0,409.0,0.0,2.0,150.0,1.0,1.9,2.0,2.0,7.0,2,Cleveland,processed.cleveland.data,182,1.0
+42.0,1.0,1.0,148.0,244.0,0.0,2.0,178.0,0.0,0.8,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,183,0.0
+59.0,1.0,1.0,178.0,270.0,0.0,2.0,145.0,0.0,4.2,3.0,0.0,7.0,0,Cleveland,processed.cleveland.data,184,0.0
+60.0,0.0,4.0,158.0,305.0,0.0,2.0,161.0,0.0,0.0,1.0,0.0,3.0,1,Cleveland,processed.cleveland.data,185,1.0
+63.0,0.0,2.0,140.0,195.0,0.0,0.0,179.0,0.0,0.0,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,186,0.0
+42.0,1.0,3.0,120.0,240.0,1.0,0.0,194.0,0.0,0.8,3.0,0.0,7.0,0,Cleveland,processed.cleveland.data,187,0.0
+66.0,1.0,2.0,160.0,246.0,0.0,0.0,120.0,1.0,0.0,2.0,3.0,6.0,2,Cleveland,processed.cleveland.data,188,1.0
+54.0,1.0,2.0,192.0,283.0,0.0,2.0,195.0,0.0,0.0,1.0,1.0,7.0,1,Cleveland,processed.cleveland.data,189,1.0
+69.0,1.0,3.0,140.0,254.0,0.0,2.0,146.0,0.0,2.0,2.0,3.0,7.0,2,Cleveland,processed.cleveland.data,190,1.0
+50.0,1.0,3.0,129.0,196.0,0.0,0.0,163.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,191,0.0
+51.0,1.0,4.0,140.0,298.0,0.0,0.0,122.0,1.0,4.2,2.0,3.0,7.0,3,Cleveland,processed.cleveland.data,192,1.0
+43.0,1.0,4.0,132.0,247.0,1.0,2.0,143.0,1.0,0.1,2.0,,7.0,1,Cleveland,processed.cleveland.data,193,1.0
+62.0,0.0,4.0,138.0,294.0,1.0,0.0,106.0,0.0,1.9,2.0,3.0,3.0,2,Cleveland,processed.cleveland.data,194,1.0
+68.0,0.0,3.0,120.0,211.0,0.0,2.0,115.0,0.0,1.5,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,195,0.0
+67.0,1.0,4.0,100.0,299.0,0.0,2.0,125.0,1.0,0.9,2.0,2.0,3.0,3,Cleveland,processed.cleveland.data,196,1.0
+69.0,1.0,1.0,160.0,234.0,1.0,2.0,131.0,0.0,0.1,2.0,1.0,3.0,0,Cleveland,processed.cleveland.data,197,0.0
+45.0,0.0,4.0,138.0,236.0,0.0,2.0,152.0,1.0,0.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,198,0.0
+50.0,0.0,2.0,120.0,244.0,0.0,0.0,162.0,0.0,1.1,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,199,0.0
+59.0,1.0,1.0,160.0,273.0,0.0,2.0,125.0,0.0,0.0,1.0,0.0,3.0,1,Cleveland,processed.cleveland.data,200,1.0
+50.0,0.0,4.0,110.0,254.0,0.0,2.0,159.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,201,0.0
+64.0,0.0,4.0,180.0,325.0,0.0,0.0,154.0,1.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,202,0.0
+57.0,1.0,3.0,150.0,126.0,1.0,0.0,173.0,0.0,0.2,1.0,1.0,7.0,0,Cleveland,processed.cleveland.data,203,0.0
+64.0,0.0,3.0,140.0,313.0,0.0,0.0,133.0,0.0,0.2,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,204,0.0
+43.0,1.0,4.0,110.0,211.0,0.0,0.0,161.0,0.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,205,0.0
+45.0,1.0,4.0,142.0,309.0,0.0,2.0,147.0,1.0,0.0,2.0,3.0,7.0,3,Cleveland,processed.cleveland.data,206,1.0
+58.0,1.0,4.0,128.0,259.0,0.0,2.0,130.0,1.0,3.0,2.0,2.0,7.0,3,Cleveland,processed.cleveland.data,207,1.0
+50.0,1.0,4.0,144.0,200.0,0.0,2.0,126.0,1.0,0.9,2.0,0.0,7.0,3,Cleveland,processed.cleveland.data,208,1.0
+55.0,1.0,2.0,130.0,262.0,0.0,0.0,155.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,209,0.0
+62.0,0.0,4.0,150.0,244.0,0.0,0.0,154.0,1.0,1.4,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,210,1.0
+37.0,0.0,3.0,120.0,215.0,0.0,0.0,170.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,211,0.0
+38.0,1.0,1.0,120.0,231.0,0.0,0.0,182.0,1.0,3.8,2.0,0.0,7.0,4,Cleveland,processed.cleveland.data,212,1.0
+41.0,1.0,3.0,130.0,214.0,0.0,2.0,168.0,0.0,2.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,213,0.0
+66.0,0.0,4.0,178.0,228.0,1.0,0.0,165.0,1.0,1.0,2.0,2.0,7.0,3,Cleveland,processed.cleveland.data,214,1.0
+52.0,1.0,4.0,112.0,230.0,0.0,0.0,160.0,0.0,0.0,1.0,1.0,3.0,1,Cleveland,processed.cleveland.data,215,1.0
+56.0,1.0,1.0,120.0,193.0,0.0,2.0,162.0,0.0,1.9,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,216,0.0
+46.0,0.0,2.0,105.0,204.0,0.0,0.0,172.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,217,0.0
+46.0,0.0,4.0,138.0,243.0,0.0,2.0,152.0,1.0,0.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,218,0.0
+64.0,0.0,4.0,130.0,303.0,0.0,0.0,122.0,0.0,2.0,2.0,2.0,3.0,0,Cleveland,processed.cleveland.data,219,0.0
+59.0,1.0,4.0,138.0,271.0,0.0,2.0,182.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,220,0.0
+41.0,0.0,3.0,112.0,268.0,0.0,2.0,172.0,1.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,221,0.0
+54.0,0.0,3.0,108.0,267.0,0.0,2.0,167.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,222,0.0
+39.0,0.0,3.0,94.0,199.0,0.0,0.0,179.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,223,0.0
+53.0,1.0,4.0,123.0,282.0,0.0,0.0,95.0,1.0,2.0,2.0,2.0,7.0,3,Cleveland,processed.cleveland.data,224,1.0
+63.0,0.0,4.0,108.0,269.0,0.0,0.0,169.0,1.0,1.8,2.0,2.0,3.0,1,Cleveland,processed.cleveland.data,225,1.0
+34.0,0.0,2.0,118.0,210.0,0.0,0.0,192.0,0.0,0.7,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,226,0.0
+47.0,1.0,4.0,112.0,204.0,0.0,0.0,143.0,0.0,0.1,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,227,0.0
+67.0,0.0,3.0,152.0,277.0,0.0,0.0,172.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,228,0.0
+54.0,1.0,4.0,110.0,206.0,0.0,2.0,108.0,1.0,0.0,2.0,1.0,3.0,3,Cleveland,processed.cleveland.data,229,1.0
+66.0,1.0,4.0,112.0,212.0,0.0,2.0,132.0,1.0,0.1,1.0,1.0,3.0,2,Cleveland,processed.cleveland.data,230,1.0
+52.0,0.0,3.0,136.0,196.0,0.0,2.0,169.0,0.0,0.1,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,231,0.0
+55.0,0.0,4.0,180.0,327.0,0.0,1.0,117.0,1.0,3.4,2.0,0.0,3.0,2,Cleveland,processed.cleveland.data,232,1.0
+49.0,1.0,3.0,118.0,149.0,0.0,2.0,126.0,0.0,0.8,1.0,3.0,3.0,1,Cleveland,processed.cleveland.data,233,1.0
+74.0,0.0,2.0,120.0,269.0,0.0,2.0,121.0,1.0,0.2,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,234,0.0
+54.0,0.0,3.0,160.0,201.0,0.0,0.0,163.0,0.0,0.0,1.0,1.0,3.0,0,Cleveland,processed.cleveland.data,235,0.0
+54.0,1.0,4.0,122.0,286.0,0.0,2.0,116.0,1.0,3.2,2.0,2.0,3.0,3,Cleveland,processed.cleveland.data,236,1.0
+56.0,1.0,4.0,130.0,283.0,1.0,2.0,103.0,1.0,1.6,3.0,0.0,7.0,2,Cleveland,processed.cleveland.data,237,1.0
+46.0,1.0,4.0,120.0,249.0,0.0,2.0,144.0,0.0,0.8,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,238,1.0
+49.0,0.0,2.0,134.0,271.0,0.0,0.0,162.0,0.0,0.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,239,0.0
+42.0,1.0,2.0,120.0,295.0,0.0,0.0,162.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,240,0.0
+41.0,1.0,2.0,110.0,235.0,0.0,0.0,153.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,241,0.0
+41.0,0.0,2.0,126.0,306.0,0.0,0.0,163.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,242,0.0
+49.0,0.0,4.0,130.0,269.0,0.0,0.0,163.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,243,0.0
+61.0,1.0,1.0,134.0,234.0,0.0,0.0,145.0,0.0,2.6,2.0,2.0,3.0,2,Cleveland,processed.cleveland.data,244,1.0
+60.0,0.0,3.0,120.0,178.0,1.0,0.0,96.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,245,0.0
+67.0,1.0,4.0,120.0,237.0,0.0,0.0,71.0,0.0,1.0,2.0,0.0,3.0,2,Cleveland,processed.cleveland.data,246,1.0
+58.0,1.0,4.0,100.0,234.0,0.0,0.0,156.0,0.0,0.1,1.0,1.0,7.0,2,Cleveland,processed.cleveland.data,247,1.0
+47.0,1.0,4.0,110.0,275.0,0.0,2.0,118.0,1.0,1.0,2.0,1.0,3.0,1,Cleveland,processed.cleveland.data,248,1.0
+52.0,1.0,4.0,125.0,212.0,0.0,0.0,168.0,0.0,1.0,1.0,2.0,7.0,3,Cleveland,processed.cleveland.data,249,1.0
+62.0,1.0,2.0,128.0,208.0,1.0,2.0,140.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,250,0.0
+57.0,1.0,4.0,110.0,201.0,0.0,0.0,126.0,1.0,1.5,2.0,0.0,6.0,0,Cleveland,processed.cleveland.data,251,0.0
+58.0,1.0,4.0,146.0,218.0,0.0,0.0,105.0,0.0,2.0,2.0,1.0,7.0,1,Cleveland,processed.cleveland.data,252,1.0
+64.0,1.0,4.0,128.0,263.0,0.0,0.0,105.0,1.0,0.2,2.0,1.0,7.0,0,Cleveland,processed.cleveland.data,253,0.0
+51.0,0.0,3.0,120.0,295.0,0.0,2.0,157.0,0.0,0.6,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,254,0.0
+43.0,1.0,4.0,115.0,303.0,0.0,0.0,181.0,0.0,1.2,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,255,0.0
+42.0,0.0,3.0,120.0,209.0,0.0,0.0,173.0,0.0,0.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,256,0.0
+67.0,0.0,4.0,106.0,223.0,0.0,0.0,142.0,0.0,0.3,1.0,2.0,3.0,0,Cleveland,processed.cleveland.data,257,0.0
+76.0,0.0,3.0,140.0,197.0,0.0,1.0,116.0,0.0,1.1,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,258,0.0
+70.0,1.0,2.0,156.0,245.0,0.0,2.0,143.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,259,0.0
+57.0,1.0,2.0,124.0,261.0,0.0,0.0,141.0,0.0,0.3,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,260,1.0
+44.0,0.0,3.0,118.0,242.0,0.0,0.0,149.0,0.0,0.3,2.0,1.0,3.0,0,Cleveland,processed.cleveland.data,261,0.0
+58.0,0.0,2.0,136.0,319.0,1.0,2.0,152.0,0.0,0.0,1.0,2.0,3.0,3,Cleveland,processed.cleveland.data,262,1.0
+60.0,0.0,1.0,150.0,240.0,0.0,0.0,171.0,0.0,0.9,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,263,0.0
+44.0,1.0,3.0,120.0,226.0,0.0,0.0,169.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,264,0.0
+61.0,1.0,4.0,138.0,166.0,0.0,2.0,125.0,1.0,3.6,2.0,1.0,3.0,4,Cleveland,processed.cleveland.data,265,1.0
+42.0,1.0,4.0,136.0,315.0,0.0,0.0,125.0,1.0,1.8,2.0,0.0,6.0,2,Cleveland,processed.cleveland.data,266,1.0
+52.0,1.0,4.0,128.0,204.0,1.0,0.0,156.0,1.0,1.0,2.0,0.0,,2,Cleveland,processed.cleveland.data,267,1.0
+59.0,1.0,3.0,126.0,218.0,1.0,0.0,134.0,0.0,2.2,2.0,1.0,6.0,2,Cleveland,processed.cleveland.data,268,1.0
+40.0,1.0,4.0,152.0,223.0,0.0,0.0,181.0,0.0,0.0,1.0,0.0,7.0,1,Cleveland,processed.cleveland.data,269,1.0
+42.0,1.0,3.0,130.0,180.0,0.0,0.0,150.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,270,0.0
+61.0,1.0,4.0,140.0,207.0,0.0,2.0,138.0,1.0,1.9,1.0,1.0,7.0,1,Cleveland,processed.cleveland.data,271,1.0
+66.0,1.0,4.0,160.0,228.0,0.0,2.0,138.0,0.0,2.3,1.0,0.0,6.0,0,Cleveland,processed.cleveland.data,272,0.0
+46.0,1.0,4.0,140.0,311.0,0.0,0.0,120.0,1.0,1.8,2.0,2.0,7.0,2,Cleveland,processed.cleveland.data,273,1.0
+71.0,0.0,4.0,112.0,149.0,0.0,0.0,125.0,0.0,1.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,274,0.0
+59.0,1.0,1.0,134.0,204.0,0.0,0.0,162.0,0.0,0.8,1.0,2.0,3.0,1,Cleveland,processed.cleveland.data,275,1.0
+64.0,1.0,1.0,170.0,227.0,0.0,2.0,155.0,0.0,0.6,2.0,0.0,7.0,0,Cleveland,processed.cleveland.data,276,0.0
+66.0,0.0,3.0,146.0,278.0,0.0,2.0,152.0,0.0,0.0,2.0,1.0,3.0,0,Cleveland,processed.cleveland.data,277,0.0
+39.0,0.0,3.0,138.0,220.0,0.0,0.0,152.0,0.0,0.0,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,278,0.0
+57.0,1.0,2.0,154.0,232.0,0.0,2.0,164.0,0.0,0.0,1.0,1.0,3.0,1,Cleveland,processed.cleveland.data,279,1.0
+58.0,0.0,4.0,130.0,197.0,0.0,0.0,131.0,0.0,0.6,2.0,0.0,3.0,0,Cleveland,processed.cleveland.data,280,0.0
+57.0,1.0,4.0,110.0,335.0,0.0,0.0,143.0,1.0,3.0,2.0,1.0,7.0,2,Cleveland,processed.cleveland.data,281,1.0
+47.0,1.0,3.0,130.0,253.0,0.0,0.0,179.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,282,0.0
+55.0,0.0,4.0,128.0,205.0,0.0,1.0,130.0,1.0,2.0,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,283,1.0
+35.0,1.0,2.0,122.0,192.0,0.0,0.0,174.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,284,0.0
+61.0,1.0,4.0,148.0,203.0,0.0,0.0,161.0,0.0,0.0,1.0,1.0,7.0,2,Cleveland,processed.cleveland.data,285,1.0
+58.0,1.0,4.0,114.0,318.0,0.0,1.0,140.0,0.0,4.4,3.0,3.0,6.0,4,Cleveland,processed.cleveland.data,286,1.0
+58.0,0.0,4.0,170.0,225.0,1.0,2.0,146.0,1.0,2.8,2.0,2.0,6.0,2,Cleveland,processed.cleveland.data,287,1.0
+58.0,1.0,2.0,125.0,220.0,0.0,0.0,144.0,0.0,0.4,2.0,,7.0,0,Cleveland,processed.cleveland.data,288,0.0
+56.0,1.0,2.0,130.0,221.0,0.0,2.0,163.0,0.0,0.0,1.0,0.0,7.0,0,Cleveland,processed.cleveland.data,289,0.0
+56.0,1.0,2.0,120.0,240.0,0.0,0.0,169.0,0.0,0.0,3.0,0.0,3.0,0,Cleveland,processed.cleveland.data,290,0.0
+67.0,1.0,3.0,152.0,212.0,0.0,2.0,150.0,0.0,0.8,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,291,1.0
+55.0,0.0,2.0,132.0,342.0,0.0,0.0,166.0,0.0,1.2,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,292,0.0
+44.0,1.0,4.0,120.0,169.0,0.0,0.0,144.0,1.0,2.8,3.0,0.0,6.0,2,Cleveland,processed.cleveland.data,293,1.0
+63.0,1.0,4.0,140.0,187.0,0.0,2.0,144.0,1.0,4.0,1.0,2.0,7.0,2,Cleveland,processed.cleveland.data,294,1.0
+63.0,0.0,4.0,124.0,197.0,0.0,0.0,136.0,1.0,0.0,2.0,0.0,3.0,1,Cleveland,processed.cleveland.data,295,1.0
+41.0,1.0,2.0,120.0,157.0,0.0,0.0,182.0,0.0,0.0,1.0,0.0,3.0,0,Cleveland,processed.cleveland.data,296,0.0
+59.0,1.0,4.0,164.0,176.0,1.0,2.0,90.0,0.0,1.0,2.0,2.0,6.0,3,Cleveland,processed.cleveland.data,297,1.0
+57.0,0.0,4.0,140.0,241.0,0.0,0.0,123.0,1.0,0.2,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,298,1.0
+45.0,1.0,1.0,110.0,264.0,0.0,0.0,132.0,0.0,1.2,2.0,0.0,7.0,1,Cleveland,processed.cleveland.data,299,1.0
+68.0,1.0,4.0,144.0,193.0,1.0,0.0,141.0,0.0,3.4,2.0,2.0,7.0,2,Cleveland,processed.cleveland.data,300,1.0
+57.0,1.0,4.0,130.0,131.0,0.0,0.0,115.0,1.0,1.2,2.0,1.0,7.0,3,Cleveland,processed.cleveland.data,301,1.0
+57.0,0.0,2.0,130.0,236.0,0.0,2.0,174.0,0.0,0.0,2.0,1.0,3.0,1,Cleveland,processed.cleveland.data,302,1.0
+38.0,1.0,3.0,138.0,175.0,0.0,0.0,173.0,0.0,0.0,1.0,,3.0,0,Cleveland,processed.cleveland.data,303,0.0
+28.0,1.0,2.0,130.0,132.0,0.0,2.0,185.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,1,0.0
+29.0,1.0,2.0,120.0,243.0,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,2,0.0
+29.0,1.0,2.0,140.0,,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,3,0.0
+30.0,0.0,1.0,170.0,237.0,0.0,1.0,170.0,0.0,0.0,,,6.0,0,Hungary,processed.hungarian.data,4,0.0
+31.0,0.0,2.0,100.0,219.0,0.0,1.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,5,0.0
+32.0,0.0,2.0,105.0,198.0,0.0,0.0,165.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,6,0.0
+32.0,1.0,2.0,110.0,225.0,0.0,0.0,184.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,7,0.0
+32.0,1.0,2.0,125.0,254.0,0.0,0.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,8,0.0
+33.0,1.0,3.0,120.0,298.0,0.0,0.0,185.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,9,0.0
+34.0,0.0,2.0,130.0,161.0,0.0,0.0,190.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,10,0.0
+34.0,1.0,2.0,150.0,214.0,0.0,1.0,168.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,11,0.0
+34.0,1.0,2.0,98.0,220.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,12,0.0
+35.0,0.0,1.0,120.0,160.0,0.0,1.0,185.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,13,0.0
+35.0,0.0,4.0,140.0,167.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,14,0.0
+35.0,1.0,2.0,120.0,308.0,0.0,2.0,180.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,15,0.0
+35.0,1.0,2.0,150.0,264.0,0.0,0.0,168.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,16,0.0
+36.0,1.0,2.0,120.0,166.0,0.0,0.0,180.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,17,0.0
+36.0,1.0,3.0,112.0,340.0,0.0,0.0,184.0,0.0,1.0,2.0,,3.0,0,Hungary,processed.hungarian.data,18,0.0
+36.0,1.0,3.0,130.0,209.0,0.0,0.0,178.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,19,0.0
+36.0,1.0,3.0,150.0,160.0,0.0,0.0,172.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,20,0.0
+37.0,0.0,2.0,120.0,260.0,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,21,0.0
+37.0,0.0,3.0,130.0,211.0,0.0,0.0,142.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,22,0.0
+37.0,0.0,4.0,130.0,173.0,0.0,1.0,184.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,23,0.0
+37.0,1.0,2.0,130.0,283.0,0.0,1.0,98.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,24,0.0
+37.0,1.0,3.0,130.0,194.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,25,0.0
+37.0,1.0,4.0,120.0,223.0,0.0,0.0,168.0,0.0,0.0,,,3.0,0,Hungary,processed.hungarian.data,26,0.0
+37.0,1.0,4.0,130.0,315.0,0.0,0.0,158.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,27,0.0
+38.0,0.0,2.0,120.0,275.0,,0.0,129.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,28,0.0
+38.0,1.0,2.0,140.0,297.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,29,0.0
+38.0,1.0,3.0,145.0,292.0,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,30,0.0
+39.0,0.0,3.0,110.0,182.0,0.0,1.0,180.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,31,0.0
+39.0,1.0,2.0,120.0,,0.0,1.0,146.0,0.0,2.0,1.0,,,0,Hungary,processed.hungarian.data,32,0.0
+39.0,1.0,2.0,120.0,200.0,0.0,0.0,160.0,1.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,33,0.0
+39.0,1.0,2.0,120.0,204.0,0.0,0.0,145.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,34,0.0
+39.0,1.0,2.0,130.0,,0.0,0.0,120.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,35,0.0
+39.0,1.0,2.0,190.0,241.0,0.0,0.0,106.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,36,0.0
+39.0,1.0,3.0,120.0,339.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,37,0.0
+39.0,1.0,3.0,160.0,147.0,1.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,38,0.0
+39.0,1.0,4.0,110.0,273.0,0.0,0.0,132.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,39,0.0
+39.0,1.0,4.0,130.0,307.0,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,40,0.0
+40.0,1.0,2.0,130.0,275.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,41,0.0
+40.0,1.0,2.0,140.0,289.0,0.0,0.0,172.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,42,0.0
+40.0,1.0,3.0,130.0,215.0,0.0,0.0,138.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,43,0.0
+40.0,1.0,3.0,130.0,281.0,0.0,0.0,167.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,44,0.0
+40.0,1.0,3.0,140.0,,0.0,0.0,188.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,45,0.0
+41.0,0.0,2.0,110.0,250.0,0.0,1.0,142.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,46,0.0
+41.0,0.0,2.0,125.0,184.0,0.0,0.0,180.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,47,0.0
+41.0,0.0,2.0,130.0,245.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,48,0.0
+41.0,1.0,2.0,120.0,291.0,0.0,1.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,49,0.0
+41.0,1.0,2.0,120.0,295.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,50,0.0
+41.0,1.0,2.0,125.0,269.0,0.0,0.0,144.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,51,0.0
+41.0,1.0,4.0,112.0,250.0,0.0,0.0,142.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,52,0.0
+42.0,0.0,3.0,115.0,211.0,0.0,1.0,137.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,53,0.0
+42.0,1.0,2.0,120.0,196.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,54,0.0
+42.0,1.0,2.0,120.0,198.0,0.0,0.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,55,0.0
+42.0,1.0,2.0,150.0,268.0,0.0,0.0,136.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,56,0.0
+42.0,1.0,3.0,120.0,228.0,0.0,0.0,152.0,1.0,1.5,2.0,,,0,Hungary,processed.hungarian.data,57,0.0
+42.0,1.0,3.0,160.0,147.0,0.0,0.0,146.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,58,0.0
+42.0,1.0,4.0,140.0,358.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,59,0.0
+43.0,0.0,1.0,100.0,223.0,0.0,0.0,142.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,60,0.0
+43.0,0.0,2.0,120.0,201.0,0.0,0.0,165.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,61,0.0
+43.0,0.0,2.0,120.0,215.0,0.0,1.0,175.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,62,0.0
+43.0,0.0,2.0,120.0,249.0,0.0,1.0,176.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,63,0.0
+43.0,0.0,2.0,120.0,266.0,0.0,0.0,118.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,64,0.0
+43.0,0.0,2.0,150.0,186.0,0.0,0.0,154.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,65,0.0
+43.0,0.0,3.0,150.0,,0.0,0.0,175.0,0.0,0.0,,,3.0,0,Hungary,processed.hungarian.data,66,0.0
+43.0,1.0,2.0,142.0,207.0,0.0,0.0,138.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,67,0.0
+44.0,0.0,4.0,120.0,218.0,0.0,1.0,115.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,68,0.0
+44.0,1.0,2.0,120.0,184.0,0.0,0.0,142.0,0.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,69,0.0
+44.0,1.0,2.0,130.0,215.0,0.0,0.0,135.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,70,0.0
+44.0,1.0,4.0,150.0,412.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,71,0.0
+45.0,0.0,2.0,130.0,237.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,72,0.0
+45.0,0.0,2.0,180.0,,0.0,0.0,180.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,73,0.0
+45.0,0.0,4.0,132.0,297.0,0.0,0.0,144.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,74,0.0
+45.0,1.0,2.0,140.0,224.0,1.0,0.0,122.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,75,0.0
+45.0,1.0,3.0,135.0,,0.0,0.0,110.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,76,0.0
+45.0,1.0,4.0,120.0,225.0,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,77,0.0
+45.0,1.0,4.0,140.0,224.0,0.0,0.0,144.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,78,0.0
+46.0,0.0,4.0,130.0,238.0,0.0,0.0,90.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,79,0.0
+46.0,1.0,2.0,140.0,275.0,0.0,0.0,165.0,1.0,0.0,,,,0,Hungary,processed.hungarian.data,80,0.0
+46.0,1.0,3.0,120.0,230.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,81,0.0
+46.0,1.0,3.0,150.0,163.0,,0.0,116.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,82,0.0
+46.0,1.0,4.0,110.0,238.0,0.0,1.0,140.0,1.0,1.0,2.0,,3.0,0,Hungary,processed.hungarian.data,83,0.0
+46.0,1.0,4.0,110.0,240.0,0.0,1.0,140.0,0.0,0.0,,,3.0,0,Hungary,processed.hungarian.data,84,0.0
+46.0,1.0,4.0,180.0,280.0,0.0,1.0,120.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,85,0.0
+47.0,0.0,2.0,140.0,257.0,0.0,0.0,135.0,0.0,1.0,1.0,,,0,Hungary,processed.hungarian.data,86,0.0
+47.0,0.0,3.0,130.0,,0.0,0.0,145.0,0.0,2.0,2.0,,,0,Hungary,processed.hungarian.data,87,0.0
+47.0,1.0,1.0,110.0,249.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,88,0.0
+47.0,1.0,2.0,160.0,263.0,0.0,0.0,174.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,89,0.0
+47.0,1.0,4.0,140.0,276.0,1.0,0.0,125.0,1.0,0.0,,,,0,Hungary,processed.hungarian.data,90,0.0
+48.0,0.0,2.0,,308.0,0.0,1.0,,,2.0,1.0,,,0,Hungary,processed.hungarian.data,91,0.0
+48.0,0.0,2.0,120.0,,1.0,1.0,148.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,92,0.0
+48.0,0.0,2.0,120.0,284.0,0.0,0.0,120.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,93,0.0
+48.0,0.0,3.0,120.0,195.0,0.0,0.0,125.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,94,0.0
+48.0,0.0,4.0,108.0,163.0,0.0,0.0,175.0,0.0,2.0,1.0,,,0,Hungary,processed.hungarian.data,95,0.0
+48.0,0.0,4.0,120.0,254.0,0.0,1.0,110.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,96,0.0
+48.0,0.0,4.0,150.0,227.0,0.0,0.0,130.0,1.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,97,0.0
+48.0,1.0,2.0,100.0,,0.0,0.0,100.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,98,0.0
+48.0,1.0,2.0,130.0,245.0,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,99,0.0
+48.0,1.0,2.0,140.0,238.0,0.0,0.0,118.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,100,0.0
+48.0,1.0,3.0,110.0,211.0,0.0,0.0,138.0,0.0,0.0,,,6.0,0,Hungary,processed.hungarian.data,101,0.0
+49.0,0.0,2.0,110.0,,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,102,0.0
+49.0,0.0,2.0,110.0,,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,103,0.0
+49.0,0.0,2.0,124.0,201.0,0.0,0.0,164.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,104,0.0
+49.0,0.0,3.0,130.0,207.0,0.0,1.0,135.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,105,0.0
+49.0,1.0,2.0,100.0,253.0,0.0,0.0,174.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,106,0.0
+49.0,1.0,3.0,140.0,187.0,0.0,0.0,172.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,107,0.0
+49.0,1.0,4.0,120.0,297.0,,0.0,132.0,0.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,108,0.0
+49.0,1.0,4.0,140.0,,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,109,0.0
+50.0,0.0,2.0,110.0,202.0,0.0,0.0,145.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,110,0.0
+50.0,0.0,4.0,120.0,328.0,0.0,0.0,110.0,1.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,111,0.0
+50.0,1.0,2.0,120.0,168.0,0.0,0.0,160.0,0.0,0.0,,0.0,,0,Hungary,processed.hungarian.data,112,0.0
+50.0,1.0,2.0,140.0,216.0,0.0,0.0,170.0,0.0,0.0,,,3.0,0,Hungary,processed.hungarian.data,113,0.0
+50.0,1.0,2.0,170.0,209.0,0.0,1.0,116.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,114,0.0
+50.0,1.0,4.0,140.0,129.0,0.0,0.0,135.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,115,0.0
+50.0,1.0,4.0,150.0,215.0,0.0,0.0,140.0,1.0,0.0,,,,0,Hungary,processed.hungarian.data,116,0.0
+51.0,0.0,2.0,160.0,194.0,0.0,0.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,117,0.0
+51.0,0.0,3.0,110.0,190.0,0.0,0.0,120.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,118,0.0
+51.0,0.0,3.0,130.0,220.0,0.0,0.0,160.0,1.0,2.0,1.0,,,0,Hungary,processed.hungarian.data,119,0.0
+51.0,0.0,3.0,150.0,200.0,0.0,0.0,120.0,0.0,0.5,1.0,,,0,Hungary,processed.hungarian.data,120,0.0
+51.0,1.0,2.0,125.0,188.0,0.0,0.0,145.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,121,0.0
+51.0,1.0,2.0,130.0,224.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,122,0.0
+51.0,1.0,4.0,130.0,179.0,0.0,0.0,100.0,0.0,0.0,,,7.0,0,Hungary,processed.hungarian.data,123,0.0
+52.0,0.0,2.0,120.0,210.0,0.0,0.0,148.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,124,0.0
+52.0,0.0,2.0,140.0,,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,125,0.0
+52.0,0.0,3.0,125.0,272.0,0.0,0.0,139.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,126,0.0
+52.0,0.0,4.0,130.0,180.0,0.0,0.0,140.0,1.0,1.5,2.0,,,0,Hungary,processed.hungarian.data,127,0.0
+52.0,1.0,2.0,120.0,284.0,0.0,0.0,118.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,128,0.0
+52.0,1.0,2.0,140.0,100.0,0.0,0.0,138.0,1.0,0.0,,,,0,Hungary,processed.hungarian.data,129,0.0
+52.0,1.0,2.0,160.0,196.0,0.0,0.0,165.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,130,0.0
+52.0,1.0,3.0,140.0,259.0,0.0,1.0,170.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,131,0.0
+53.0,0.0,2.0,113.0,468.0,,0.0,127.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,132,0.0
+53.0,0.0,2.0,140.0,216.0,0.0,0.0,142.0,1.0,2.0,2.0,,,0,Hungary,processed.hungarian.data,133,0.0
+53.0,0.0,3.0,120.0,274.0,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,134,0.0
+53.0,1.0,2.0,120.0,,0.0,0.0,132.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,135,0.0
+53.0,1.0,2.0,140.0,320.0,0.0,0.0,162.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,136,0.0
+53.0,1.0,3.0,120.0,195.0,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,137,0.0
+53.0,1.0,4.0,124.0,260.0,0.0,1.0,112.0,1.0,3.0,2.0,,,0,Hungary,processed.hungarian.data,138,0.0
+53.0,1.0,4.0,130.0,182.0,0.0,0.0,148.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,139,0.0
+53.0,1.0,4.0,140.0,243.0,0.0,0.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,140,0.0
+54.0,0.0,2.0,120.0,221.0,0.0,0.0,138.0,0.0,1.0,1.0,,,0,Hungary,processed.hungarian.data,141,0.0
+54.0,0.0,2.0,120.0,230.0,1.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,142,0.0
+54.0,0.0,2.0,120.0,273.0,0.0,0.0,150.0,0.0,1.5,2.0,,,0,Hungary,processed.hungarian.data,143,0.0
+54.0,0.0,2.0,130.0,253.0,0.0,1.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,144,0.0
+54.0,0.0,2.0,140.0,309.0,,1.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,145,0.0
+54.0,0.0,2.0,150.0,230.0,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,146,0.0
+54.0,0.0,2.0,160.0,312.0,0.0,0.0,130.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,147,0.0
+54.0,1.0,1.0,120.0,171.0,0.0,0.0,137.0,0.0,2.0,1.0,,,0,Hungary,processed.hungarian.data,148,0.0
+54.0,1.0,2.0,110.0,208.0,0.0,0.0,142.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,149,0.0
+54.0,1.0,2.0,120.0,238.0,0.0,0.0,154.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,150,0.0
+54.0,1.0,2.0,120.0,246.0,0.0,0.0,110.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,151,0.0
+54.0,1.0,2.0,160.0,195.0,0.0,1.0,130.0,0.0,1.0,1.0,,,0,Hungary,processed.hungarian.data,152,0.0
+54.0,1.0,2.0,160.0,305.0,0.0,0.0,175.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,153,0.0
+54.0,1.0,3.0,120.0,217.0,0.0,0.0,137.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,154,0.0
+54.0,1.0,3.0,150.0,,0.0,0.0,122.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,155,0.0
+54.0,1.0,4.0,150.0,365.0,0.0,1.0,134.0,0.0,1.0,1.0,,,0,Hungary,processed.hungarian.data,156,0.0
+55.0,0.0,2.0,110.0,344.0,0.0,1.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,157,0.0
+55.0,0.0,2.0,122.0,320.0,0.0,0.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,158,0.0
+55.0,0.0,2.0,130.0,394.0,0.0,2.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,159,0.0
+55.0,1.0,2.0,120.0,256.0,1.0,0.0,137.0,0.0,0.0,,,7.0,0,Hungary,processed.hungarian.data,160,0.0
+55.0,1.0,2.0,140.0,196.0,0.0,0.0,150.0,0.0,0.0,,,7.0,0,Hungary,processed.hungarian.data,161,0.0
+55.0,1.0,2.0,145.0,326.0,0.0,0.0,155.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,162,0.0
+55.0,1.0,3.0,110.0,277.0,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,163,0.0
+55.0,1.0,3.0,120.0,220.0,0.0,2.0,134.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,164,0.0
+55.0,1.0,4.0,120.0,270.0,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,165,0.0
+55.0,1.0,4.0,140.0,229.0,0.0,0.0,110.0,1.0,0.5,2.0,,,0,Hungary,processed.hungarian.data,166,0.0
+56.0,0.0,3.0,130.0,219.0,,1.0,164.0,0.0,0.0,,,7.0,0,Hungary,processed.hungarian.data,167,0.0
+56.0,1.0,2.0,130.0,184.0,0.0,0.0,100.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,168,0.0
+56.0,1.0,3.0,130.0,,0.0,0.0,114.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,169,0.0
+56.0,1.0,3.0,130.0,276.0,0.0,0.0,128.0,1.0,1.0,1.0,,6.0,0,Hungary,processed.hungarian.data,170,0.0
+56.0,1.0,4.0,120.0,85.0,0.0,0.0,140.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,171,0.0
+57.0,0.0,1.0,130.0,308.0,0.0,0.0,98.0,0.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,172,0.0
+57.0,0.0,4.0,180.0,347.0,0.0,1.0,126.0,1.0,0.8,2.0,,,0,Hungary,processed.hungarian.data,173,0.0
+57.0,1.0,2.0,140.0,260.0,1.0,0.0,140.0,0.0,0.0,,,6.0,0,Hungary,processed.hungarian.data,174,0.0
+58.0,1.0,2.0,130.0,230.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,175,0.0
+58.0,1.0,2.0,130.0,251.0,0.0,0.0,110.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,176,0.0
+58.0,1.0,3.0,140.0,179.0,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,177,0.0
+58.0,1.0,4.0,135.0,222.0,0.0,0.0,100.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,178,0.0
+59.0,0.0,2.0,130.0,188.0,0.0,0.0,124.0,0.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,179,0.0
+59.0,1.0,2.0,140.0,287.0,0.0,0.0,150.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,180,0.0
+59.0,1.0,3.0,130.0,318.0,0.0,0.0,120.0,1.0,1.0,2.0,,3.0,0,Hungary,processed.hungarian.data,181,0.0
+59.0,1.0,3.0,180.0,213.0,0.0,0.0,100.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,182,0.0
+59.0,1.0,4.0,140.0,,0.0,0.0,140.0,0.0,0.0,,0.0,,0,Hungary,processed.hungarian.data,183,0.0
+60.0,1.0,3.0,120.0,246.0,0.0,2.0,135.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,184,0.0
+61.0,0.0,4.0,130.0,294.0,0.0,1.0,120.0,1.0,1.0,2.0,,,0,Hungary,processed.hungarian.data,185,0.0
+61.0,1.0,4.0,125.0,292.0,0.0,1.0,115.0,1.0,0.0,,,,0,Hungary,processed.hungarian.data,186,0.0
+62.0,0.0,1.0,160.0,193.0,0.0,0.0,116.0,0.0,0.0,,,,0,Hungary,processed.hungarian.data,187,0.0
+62.0,1.0,2.0,140.0,271.0,0.0,0.0,152.0,0.0,1.0,1.0,,,0,Hungary,processed.hungarian.data,188,0.0
+31.0,1.0,4.0,120.0,270.0,0.0,0.0,153.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,189,1.0
+33.0,0.0,4.0,100.0,246.0,0.0,0.0,150.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,190,1.0
+34.0,1.0,1.0,140.0,156.0,0.0,0.0,180.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,191,1.0
+35.0,1.0,2.0,110.0,257.0,0.0,0.0,140.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,192,1.0
+36.0,1.0,2.0,120.0,267.0,0.0,0.0,160.0,0.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,193,1.0
+37.0,1.0,4.0,140.0,207.0,0.0,0.0,130.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,194,1.0
+38.0,1.0,4.0,110.0,196.0,0.0,0.0,166.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,195,1.0
+38.0,1.0,4.0,120.0,282.0,0.0,0.0,170.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,196,1.0
+38.0,1.0,4.0,92.0,117.0,0.0,0.0,134.0,1.0,2.5,2.0,,,1,Hungary,processed.hungarian.data,197,1.0
+40.0,1.0,4.0,120.0,466.0,,0.0,152.0,1.0,1.0,2.0,,6.0,1,Hungary,processed.hungarian.data,198,1.0
+41.0,1.0,4.0,110.0,289.0,0.0,0.0,170.0,0.0,0.0,,,6.0,1,Hungary,processed.hungarian.data,199,1.0
+41.0,1.0,4.0,120.0,237.0,,0.0,138.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,200,1.0
+43.0,1.0,4.0,150.0,247.0,0.0,0.0,130.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,201,1.0
+46.0,1.0,4.0,110.0,202.0,0.0,0.0,150.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,202,1.0
+46.0,1.0,4.0,118.0,186.0,0.0,0.0,124.0,0.0,0.0,,,7.0,1,Hungary,processed.hungarian.data,203,1.0
+46.0,1.0,4.0,120.0,277.0,0.0,0.0,125.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,204,1.0
+47.0,1.0,3.0,140.0,193.0,0.0,0.0,145.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,205,1.0
+47.0,1.0,4.0,150.0,226.0,0.0,0.0,98.0,1.0,1.5,2.0,0.0,7.0,1,Hungary,processed.hungarian.data,206,1.0
+48.0,1.0,4.0,106.0,263.0,1.0,0.0,110.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,207,1.0
+48.0,1.0,4.0,120.0,260.0,0.0,0.0,115.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,208,1.0
+48.0,1.0,4.0,160.0,268.0,0.0,0.0,103.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,209,1.0
+49.0,0.0,3.0,160.0,180.0,0.0,0.0,156.0,0.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,210,1.0
+49.0,1.0,3.0,115.0,265.0,0.0,0.0,175.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,211,1.0
+49.0,1.0,4.0,130.0,206.0,0.0,0.0,170.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,212,1.0
+50.0,0.0,3.0,140.0,288.0,0.0,0.0,140.0,1.0,0.0,,,7.0,1,Hungary,processed.hungarian.data,213,1.0
+50.0,1.0,4.0,145.0,264.0,0.0,0.0,150.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,214,1.0
+51.0,0.0,4.0,160.0,303.0,0.0,0.0,150.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,215,1.0
+52.0,1.0,4.0,130.0,225.0,0.0,0.0,120.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,216,1.0
+54.0,1.0,4.0,125.0,216.0,0.0,0.0,140.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,217,1.0
+54.0,1.0,4.0,125.0,224.0,0.0,0.0,122.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,218,1.0
+55.0,1.0,4.0,140.0,201.0,0.0,0.0,130.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,219,1.0
+57.0,1.0,2.0,140.0,265.0,0.0,1.0,145.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,220,1.0
+58.0,1.0,3.0,130.0,213.0,0.0,1.0,140.0,0.0,0.0,,,6.0,1,Hungary,processed.hungarian.data,221,1.0
+59.0,0.0,4.0,130.0,338.0,1.0,1.0,130.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,222,1.0
+60.0,1.0,4.0,100.0,248.0,0.0,0.0,125.0,0.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,223,1.0
+63.0,1.0,4.0,150.0,223.0,0.0,0.0,115.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,224,1.0
+65.0,1.0,4.0,140.0,306.0,1.0,0.0,87.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,225,1.0
+32.0,1.0,4.0,118.0,529.0,0.0,0.0,130.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,226,1.0
+38.0,1.0,4.0,110.0,,0.0,0.0,150.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,227,1.0
+39.0,1.0,4.0,110.0,280.0,0.0,0.0,150.0,0.0,0.0,,,6.0,1,Hungary,processed.hungarian.data,228,1.0
+40.0,0.0,4.0,150.0,392.0,0.0,0.0,130.0,0.0,2.0,2.0,,6.0,1,Hungary,processed.hungarian.data,229,1.0
+43.0,1.0,1.0,120.0,291.0,0.0,1.0,155.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,230,1.0
+45.0,1.0,4.0,130.0,219.0,0.0,1.0,130.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,231,1.0
+46.0,1.0,4.0,120.0,231.0,0.0,0.0,115.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,232,1.0
+46.0,1.0,4.0,130.0,222.0,0.0,0.0,112.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,233,1.0
+48.0,1.0,4.0,122.0,275.0,1.0,1.0,150.0,1.0,2.0,3.0,,,1,Hungary,processed.hungarian.data,234,1.0
+48.0,1.0,4.0,160.0,193.0,0.0,0.0,102.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,235,1.0
+48.0,1.0,4.0,160.0,329.0,0.0,0.0,92.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,236,1.0
+48.0,1.0,4.0,160.0,355.0,0.0,0.0,99.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,237,1.0
+50.0,1.0,4.0,130.0,233.0,0.0,0.0,121.0,1.0,2.0,2.0,,7.0,1,Hungary,processed.hungarian.data,238,1.0
+52.0,1.0,4.0,120.0,182.0,0.0,0.0,150.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,239,1.0
+52.0,1.0,4.0,170.0,,0.0,0.0,126.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,240,1.0
+53.0,1.0,4.0,120.0,246.0,0.0,0.0,116.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,241,1.0
+54.0,1.0,3.0,120.0,237.0,0.0,0.0,150.0,1.0,1.5,,,7.0,1,Hungary,processed.hungarian.data,242,1.0
+54.0,1.0,4.0,130.0,242.0,0.0,0.0,91.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,243,1.0
+54.0,1.0,4.0,130.0,603.0,1.0,0.0,125.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,244,1.0
+54.0,1.0,4.0,140.0,,0.0,0.0,118.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,245,1.0
+54.0,1.0,4.0,200.0,198.0,0.0,0.0,142.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,246,1.0
+55.0,1.0,4.0,140.0,268.0,0.0,0.0,128.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,247,1.0
+56.0,1.0,4.0,150.0,213.0,1.0,0.0,125.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,248,1.0
+57.0,1.0,4.0,150.0,255.0,0.0,0.0,92.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,249,1.0
+58.0,1.0,3.0,160.0,211.0,1.0,1.0,92.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,250,1.0
+58.0,1.0,4.0,130.0,263.0,0.0,0.0,140.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,251,1.0
+41.0,1.0,4.0,130.0,172.0,0.0,1.0,130.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,252,1.0
+43.0,1.0,4.0,120.0,175.0,0.0,0.0,120.0,1.0,1.0,2.0,,7.0,1,Hungary,processed.hungarian.data,253,1.0
+44.0,1.0,2.0,150.0,288.0,0.0,0.0,150.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,254,1.0
+44.0,1.0,4.0,130.0,290.0,0.0,0.0,100.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,255,1.0
+46.0,1.0,1.0,140.0,272.0,1.0,0.0,175.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,256,1.0
+47.0,0.0,3.0,135.0,248.0,1.0,0.0,170.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,257,1.0
+48.0,0.0,4.0,138.0,214.0,0.0,0.0,108.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,258,1.0
+49.0,1.0,4.0,130.0,341.0,0.0,0.0,120.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,259,1.0
+49.0,1.0,4.0,140.0,234.0,0.0,0.0,140.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,260,1.0
+51.0,1.0,3.0,135.0,160.0,0.0,0.0,150.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,261,1.0
+52.0,1.0,4.0,112.0,342.0,0.0,1.0,96.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,262,1.0
+52.0,1.0,4.0,130.0,298.0,0.0,0.0,110.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,263,1.0
+52.0,1.0,4.0,140.0,404.0,0.0,0.0,124.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,264,1.0
+52.0,1.0,4.0,160.0,246.0,0.0,1.0,82.0,1.0,4.0,2.0,,,1,Hungary,processed.hungarian.data,265,1.0
+53.0,1.0,3.0,145.0,518.0,0.0,0.0,130.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,266,1.0
+53.0,1.0,4.0,180.0,285.0,0.0,1.0,120.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,267,1.0
+54.0,1.0,4.0,140.0,216.0,0.0,0.0,105.0,0.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,268,1.0
+55.0,1.0,1.0,140.0,295.0,0.0,,136.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,269,1.0
+55.0,1.0,2.0,160.0,292.0,1.0,0.0,143.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,270,1.0
+55.0,1.0,4.0,145.0,248.0,0.0,0.0,96.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,271,1.0
+56.0,0.0,2.0,120.0,279.0,0.0,0.0,150.0,0.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,272,1.0
+56.0,1.0,4.0,150.0,230.0,0.0,1.0,124.0,1.0,1.5,2.0,,,1,Hungary,processed.hungarian.data,273,1.0
+56.0,1.0,4.0,170.0,388.0,0.0,1.0,122.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,274,1.0
+58.0,1.0,2.0,136.0,164.0,0.0,1.0,99.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,275,1.0
+59.0,1.0,4.0,130.0,,0.0,0.0,125.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,276,1.0
+59.0,1.0,4.0,140.0,264.0,1.0,2.0,119.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,277,1.0
+65.0,1.0,4.0,170.0,263.0,1.0,0.0,112.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,278,1.0
+66.0,1.0,4.0,140.0,,0.0,0.0,94.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,279,1.0
+41.0,1.0,4.0,120.0,336.0,0.0,0.0,118.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,280,1.0
+43.0,1.0,4.0,140.0,288.0,0.0,0.0,135.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,281,1.0
+44.0,1.0,4.0,135.0,491.0,0.0,0.0,135.0,0.0,0.0,,,,1,Hungary,processed.hungarian.data,282,1.0
+47.0,0.0,4.0,120.0,205.0,0.0,0.0,98.0,1.0,2.0,2.0,,6.0,1,Hungary,processed.hungarian.data,283,1.0
+47.0,1.0,4.0,160.0,291.0,0.0,1.0,158.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,284,1.0
+49.0,1.0,4.0,128.0,212.0,0.0,0.0,96.0,1.0,0.0,,,,1,Hungary,processed.hungarian.data,285,1.0
+49.0,1.0,4.0,150.0,222.0,0.0,0.0,122.0,0.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,286,1.0
+50.0,1.0,4.0,140.0,231.0,0.0,1.0,140.0,1.0,5.0,2.0,,,1,Hungary,processed.hungarian.data,287,1.0
+50.0,1.0,4.0,140.0,341.0,0.0,1.0,125.0,1.0,2.5,2.0,,,1,Hungary,processed.hungarian.data,288,1.0
+52.0,1.0,4.0,140.0,266.0,0.0,0.0,134.0,1.0,2.0,2.0,,,1,Hungary,processed.hungarian.data,289,1.0
+52.0,1.0,4.0,160.0,331.0,0.0,0.0,94.0,1.0,2.5,,,,1,Hungary,processed.hungarian.data,290,1.0
+54.0,0.0,3.0,130.0,294.0,0.0,1.0,100.0,1.0,0.0,2.0,,,1,Hungary,processed.hungarian.data,291,1.0
+56.0,1.0,4.0,155.0,342.0,1.0,0.0,150.0,1.0,3.0,2.0,,,1,Hungary,processed.hungarian.data,292,1.0
+58.0,0.0,2.0,180.0,393.0,0.0,0.0,110.0,1.0,1.0,2.0,,7.0,1,Hungary,processed.hungarian.data,293,1.0
+65.0,1.0,4.0,130.0,275.0,0.0,1.0,115.0,1.0,1.0,2.0,,,1,Hungary,processed.hungarian.data,294,1.0
+32.0,1.0,1.0,95.0,,,0.0,127.0,0.0,0.7,1.0,,,1,Switzerland,processed.switzerland.data,1,1.0
+34.0,1.0,4.0,115.0,,,,154.0,0.0,0.2,1.0,,,1,Switzerland,processed.switzerland.data,2,1.0
+35.0,1.0,4.0,,,,0.0,130.0,1.0,,,,7.0,3,Switzerland,processed.switzerland.data,3,1.0
+36.0,1.0,4.0,110.0,,,0.0,125.0,1.0,1.0,2.0,,6.0,1,Switzerland,processed.switzerland.data,4,1.0
+38.0,0.0,4.0,105.0,,,0.0,166.0,0.0,2.8,1.0,,,2,Switzerland,processed.switzerland.data,5,1.0
+38.0,0.0,4.0,110.0,,0.0,0.0,156.0,0.0,0.0,2.0,,3.0,1,Switzerland,processed.switzerland.data,6,1.0
+38.0,1.0,3.0,100.0,,,0.0,179.0,0.0,-1.1,1.0,,,0,Switzerland,processed.switzerland.data,7,0.0
+38.0,1.0,3.0,115.0,,0.0,0.0,128.0,1.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,8,1.0
+38.0,1.0,4.0,135.0,,,0.0,150.0,0.0,0.0,,,3.0,2,Switzerland,processed.switzerland.data,9,1.0
+38.0,1.0,4.0,150.0,,,0.0,120.0,1.0,,,,3.0,1,Switzerland,processed.switzerland.data,10,1.0
+40.0,1.0,4.0,95.0,,,1.0,144.0,0.0,0.0,1.0,,,2,Switzerland,processed.switzerland.data,11,1.0
+41.0,1.0,4.0,125.0,,,0.0,176.0,0.0,1.6,1.0,,,2,Switzerland,processed.switzerland.data,12,1.0
+42.0,1.0,4.0,105.0,,,0.0,128.0,1.0,-1.5,3.0,,,1,Switzerland,processed.switzerland.data,13,1.0
+42.0,1.0,4.0,145.0,,0.0,0.0,99.0,1.0,0.0,2.0,,,2,Switzerland,processed.switzerland.data,14,1.0
+43.0,1.0,4.0,100.0,,,0.0,122.0,0.0,1.5,3.0,,,3,Switzerland,processed.switzerland.data,15,1.0
+43.0,1.0,4.0,115.0,,0.0,0.0,145.0,1.0,2.0,2.0,,7.0,4,Switzerland,processed.switzerland.data,16,1.0
+43.0,1.0,4.0,140.0,,0.0,1.0,140.0,1.0,0.5,1.0,,7.0,2,Switzerland,processed.switzerland.data,17,1.0
+45.0,1.0,3.0,110.0,,,0.0,138.0,0.0,-0.1,1.0,,,0,Switzerland,processed.switzerland.data,18,0.0
+46.0,1.0,4.0,100.0,,,1.0,133.0,0.0,-2.6,2.0,,,1,Switzerland,processed.switzerland.data,19,1.0
+46.0,1.0,4.0,115.0,,0.0,0.0,113.0,1.0,1.5,2.0,,7.0,1,Switzerland,processed.switzerland.data,20,1.0
+47.0,1.0,3.0,110.0,,,0.0,120.0,1.0,0.0,,,3.0,1,Switzerland,processed.switzerland.data,21,1.0
+47.0,1.0,3.0,155.0,,0.0,0.0,118.0,1.0,1.0,2.0,,3.0,3,Switzerland,processed.switzerland.data,22,1.0
+47.0,1.0,4.0,110.0,,,1.0,149.0,0.0,2.1,1.0,,,2,Switzerland,processed.switzerland.data,23,1.0
+47.0,1.0,4.0,160.0,,0.0,0.0,124.0,1.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,24,1.0
+48.0,1.0,4.0,115.0,,,0.0,128.0,0.0,0.0,2.0,,6.0,2,Switzerland,processed.switzerland.data,25,1.0
+50.0,0.0,4.0,160.0,,,0.0,110.0,0.0,0.0,,,3.0,1,Switzerland,processed.switzerland.data,26,1.0
+50.0,1.0,4.0,115.0,,0.0,0.0,120.0,1.0,0.5,2.0,,6.0,3,Switzerland,processed.switzerland.data,27,1.0
+50.0,1.0,4.0,120.0,,0.0,1.0,156.0,1.0,0.0,1.0,,6.0,3,Switzerland,processed.switzerland.data,28,1.0
+50.0,1.0,4.0,145.0,,,0.0,139.0,1.0,0.7,2.0,,,1,Switzerland,processed.switzerland.data,29,1.0
+51.0,0.0,4.0,120.0,,,0.0,127.0,1.0,1.5,1.0,,,2,Switzerland,processed.switzerland.data,30,1.0
+51.0,1.0,4.0,110.0,,,0.0,92.0,0.0,0.0,2.0,,,4,Switzerland,processed.switzerland.data,31,1.0
+51.0,1.0,4.0,120.0,,1.0,0.0,104.0,0.0,0.0,2.0,,3.0,3,Switzerland,processed.switzerland.data,32,1.0
+51.0,1.0,4.0,130.0,,,0.0,170.0,0.0,-0.7,1.0,,,2,Switzerland,processed.switzerland.data,33,1.0
+51.0,1.0,4.0,130.0,,,1.0,163.0,0.0,0.0,,,7.0,1,Switzerland,processed.switzerland.data,34,1.0
+51.0,1.0,4.0,140.0,,0.0,0.0,60.0,0.0,0.0,2.0,,3.0,2,Switzerland,processed.switzerland.data,35,1.0
+51.0,1.0,4.0,95.0,,,0.0,126.0,0.0,2.2,2.0,,,2,Switzerland,processed.switzerland.data,36,1.0
+52.0,1.0,4.0,130.0,,,0.0,120.0,0.0,0.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,37,1.0
+52.0,1.0,4.0,135.0,,,0.0,128.0,1.0,2.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,38,1.0
+52.0,1.0,4.0,165.0,,,0.0,122.0,1.0,1.0,1.0,,7.0,2,Switzerland,processed.switzerland.data,39,1.0
+52.0,1.0,4.0,95.0,,,0.0,82.0,1.0,,,,,2,Switzerland,processed.switzerland.data,40,1.0
+53.0,1.0,2.0,120.0,,0.0,0.0,95.0,0.0,0.0,2.0,,3.0,3,Switzerland,processed.switzerland.data,41,1.0
+53.0,1.0,2.0,130.0,,,1.0,120.0,0.0,0.7,3.0,,,0,Switzerland,processed.switzerland.data,42,0.0
+53.0,1.0,3.0,105.0,,0.0,0.0,115.0,0.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,43,1.0
+53.0,1.0,3.0,160.0,,,2.0,122.0,1.0,0.0,,,7.0,1,Switzerland,processed.switzerland.data,44,1.0
+53.0,1.0,4.0,120.0,,,0.0,120.0,0.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,45,1.0
+53.0,1.0,4.0,125.0,,,0.0,120.0,0.0,1.5,1.0,,,4,Switzerland,processed.switzerland.data,46,1.0
+53.0,1.0,4.0,130.0,,0.0,2.0,135.0,1.0,1.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,47,1.0
+53.0,1.0,4.0,80.0,,,0.0,141.0,1.0,2.0,3.0,,,0,Switzerland,processed.switzerland.data,48,0.0
+54.0,1.0,4.0,120.0,,0.0,0.0,155.0,0.0,0.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,49,1.0
+54.0,1.0,4.0,130.0,,,0.0,110.0,1.0,3.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,50,1.0
+54.0,1.0,4.0,180.0,,,0.0,150.0,0.0,1.5,2.0,,7.0,1,Switzerland,processed.switzerland.data,51,1.0
+55.0,1.0,2.0,140.0,,,1.0,150.0,0.0,0.2,1.0,,,0,Switzerland,processed.switzerland.data,52,0.0
+55.0,1.0,4.0,115.0,,,0.0,155.0,0.0,0.1,2.0,,,1,Switzerland,processed.switzerland.data,53,1.0
+55.0,1.0,4.0,120.0,,0.0,1.0,92.0,0.0,0.3,1.0,,7.0,4,Switzerland,processed.switzerland.data,54,1.0
+55.0,1.0,4.0,140.0,,0.0,0.0,83.0,0.0,0.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,55,1.0
+56.0,1.0,3.0,120.0,,0.0,0.0,97.0,0.0,0.0,2.0,,7.0,0,Switzerland,processed.switzerland.data,56,0.0
+56.0,1.0,3.0,125.0,,,0.0,98.0,0.0,-2.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,57,1.0
+56.0,1.0,3.0,155.0,,0.0,1.0,99.0,0.0,0.0,2.0,,3.0,2,Switzerland,processed.switzerland.data,58,1.0
+56.0,1.0,4.0,115.0,,,1.0,82.0,0.0,-1.0,1.0,,,1,Switzerland,processed.switzerland.data,59,1.0
+56.0,1.0,4.0,120.0,,0.0,1.0,100.0,1.0,-1.0,3.0,,7.0,2,Switzerland,processed.switzerland.data,60,1.0
+56.0,1.0,4.0,120.0,,0.0,1.0,148.0,0.0,0.0,2.0,,,2,Switzerland,processed.switzerland.data,61,1.0
+56.0,1.0,4.0,125.0,,1.0,0.0,103.0,1.0,1.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,62,1.0
+56.0,1.0,4.0,140.0,,,0.0,121.0,1.0,1.8,1.0,,,1,Switzerland,processed.switzerland.data,63,1.0
+57.0,1.0,3.0,105.0,,,0.0,148.0,0.0,0.3,2.0,,,1,Switzerland,processed.switzerland.data,64,1.0
+57.0,1.0,4.0,110.0,,,1.0,131.0,1.0,1.4,1.0,1.0,,3,Switzerland,processed.switzerland.data,65,1.0
+57.0,1.0,4.0,140.0,,0.0,0.0,120.0,1.0,2.0,2.0,,6.0,2,Switzerland,processed.switzerland.data,66,1.0
+57.0,1.0,4.0,140.0,,,0.0,100.0,1.0,0.0,,,6.0,3,Switzerland,processed.switzerland.data,67,1.0
+57.0,1.0,4.0,160.0,,,0.0,98.0,1.0,2.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,68,1.0
+57.0,1.0,4.0,95.0,,,0.0,182.0,0.0,0.7,3.0,,,1,Switzerland,processed.switzerland.data,69,1.0
+58.0,1.0,4.0,115.0,,,0.0,138.0,0.0,0.5,1.0,,,1,Switzerland,processed.switzerland.data,70,1.0
+58.0,1.0,4.0,130.0,,0.0,1.0,100.0,1.0,1.0,2.0,,6.0,4,Switzerland,processed.switzerland.data,71,1.0
+58.0,1.0,4.0,170.0,,,1.0,105.0,1.0,0.0,,,3.0,1,Switzerland,processed.switzerland.data,72,1.0
+59.0,1.0,3.0,125.0,,,0.0,175.0,0.0,2.6,2.0,,,1,Switzerland,processed.switzerland.data,73,1.0
+59.0,1.0,4.0,110.0,,,0.0,94.0,0.0,0.0,,,6.0,3,Switzerland,processed.switzerland.data,74,1.0
+59.0,1.0,4.0,120.0,,0.0,0.0,115.0,0.0,0.0,2.0,,3.0,2,Switzerland,processed.switzerland.data,75,1.0
+59.0,1.0,4.0,125.0,,,0.0,119.0,1.0,0.9,1.0,,,1,Switzerland,processed.switzerland.data,76,1.0
+59.0,1.0,4.0,135.0,,0.0,0.0,115.0,1.0,1.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,77,1.0
+60.0,1.0,3.0,115.0,,,0.0,143.0,0.0,2.4,1.0,,,1,Switzerland,processed.switzerland.data,78,1.0
+60.0,1.0,4.0,125.0,,,0.0,110.0,0.0,0.1,1.0,2.0,,3,Switzerland,processed.switzerland.data,79,1.0
+60.0,1.0,4.0,130.0,,,1.0,130.0,1.0,1.1,3.0,1.0,,1,Switzerland,processed.switzerland.data,80,1.0
+60.0,1.0,4.0,135.0,,0.0,0.0,63.0,1.0,0.5,1.0,,7.0,3,Switzerland,processed.switzerland.data,81,1.0
+60.0,1.0,4.0,160.0,,0.0,1.0,99.0,1.0,0.5,2.0,,7.0,3,Switzerland,processed.switzerland.data,82,1.0
+60.0,1.0,4.0,160.0,,,0.0,149.0,0.0,0.4,2.0,,,1,Switzerland,processed.switzerland.data,83,1.0
+61.0,1.0,3.0,200.0,,,1.0,70.0,0.0,0.0,,,3.0,3,Switzerland,processed.switzerland.data,84,1.0
+61.0,1.0,4.0,105.0,,,0.0,110.0,1.0,1.5,1.0,,,1,Switzerland,processed.switzerland.data,85,1.0
+61.0,1.0,4.0,110.0,,,0.0,113.0,0.0,1.4,2.0,,,1,Switzerland,processed.switzerland.data,86,1.0
+61.0,1.0,4.0,125.0,,0.0,0.0,105.0,1.0,0.0,3.0,,7.0,3,Switzerland,processed.switzerland.data,87,1.0
+61.0,1.0,4.0,130.0,,0.0,2.0,115.0,0.0,0.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,88,1.0
+61.0,1.0,4.0,130.0,,,0.0,77.0,0.0,2.5,2.0,,,3,Switzerland,processed.switzerland.data,89,1.0
+61.0,1.0,4.0,150.0,,0.0,0.0,105.0,1.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,90,1.0
+61.0,1.0,4.0,150.0,,0.0,0.0,117.0,1.0,2.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,91,1.0
+61.0,1.0,4.0,160.0,,1.0,1.0,145.0,0.0,1.0,2.0,,7.0,2,Switzerland,processed.switzerland.data,92,1.0
+62.0,0.0,1.0,140.0,,,0.0,143.0,0.0,0.0,,,3.0,2,Switzerland,processed.switzerland.data,93,1.0
+62.0,0.0,4.0,120.0,,,1.0,123.0,1.0,1.7,3.0,,,1,Switzerland,processed.switzerland.data,94,1.0
+62.0,1.0,1.0,120.0,,,2.0,134.0,0.0,-0.8,2.0,2.0,,1,Switzerland,processed.switzerland.data,95,1.0
+62.0,1.0,3.0,160.0,,0.0,0.0,72.0,1.0,0.0,2.0,,3.0,3,Switzerland,processed.switzerland.data,96,1.0
+62.0,1.0,4.0,115.0,,,0.0,128.0,1.0,2.5,3.0,,,2,Switzerland,processed.switzerland.data,97,1.0
+62.0,1.0,4.0,115.0,,,0.0,72.0,1.0,-0.5,2.0,,3.0,1,Switzerland,processed.switzerland.data,98,1.0
+62.0,1.0,4.0,150.0,,,1.0,78.0,0.0,2.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,99,1.0
+63.0,1.0,4.0,100.0,,,0.0,109.0,0.0,-0.9,2.0,,,1,Switzerland,processed.switzerland.data,100,1.0
+63.0,1.0,4.0,140.0,,,2.0,149.0,0.0,2.0,1.0,,,2,Switzerland,processed.switzerland.data,101,1.0
+63.0,1.0,4.0,150.0,,0.0,0.0,86.0,1.0,2.0,2.0,,,3,Switzerland,processed.switzerland.data,102,1.0
+63.0,1.0,4.0,150.0,,,1.0,154.0,0.0,3.7,1.0,,,3,Switzerland,processed.switzerland.data,103,1.0
+63.0,1.0,4.0,185.0,,0.0,0.0,98.0,1.0,0.0,1.0,,7.0,1,Switzerland,processed.switzerland.data,104,1.0
+64.0,0.0,4.0,200.0,,0.0,0.0,140.0,1.0,1.0,2.0,,3.0,3,Switzerland,processed.switzerland.data,105,1.0
+64.0,0.0,4.0,95.0,,,0.0,145.0,0.0,1.1,3.0,,,1,Switzerland,processed.switzerland.data,106,1.0
+64.0,1.0,4.0,110.0,,,0.0,114.0,1.0,1.3,3.0,,,1,Switzerland,processed.switzerland.data,107,1.0
+65.0,1.0,4.0,115.0,,0.0,0.0,93.0,1.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,108,1.0
+65.0,1.0,4.0,145.0,,,1.0,67.0,0.0,,,,6.0,3,Switzerland,processed.switzerland.data,109,1.0
+65.0,1.0,4.0,155.0,,,0.0,154.0,0.0,1.0,1.0,,,0,Switzerland,processed.switzerland.data,110,0.0
+65.0,1.0,4.0,160.0,,1.0,1.0,122.0,0.0,,,,7.0,3,Switzerland,processed.switzerland.data,111,1.0
+66.0,0.0,4.0,155.0,,,0.0,90.0,0.0,0.0,,,7.0,1,Switzerland,processed.switzerland.data,112,1.0
+66.0,1.0,4.0,150.0,,0.0,0.0,108.0,1.0,2.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,113,1.0
+67.0,1.0,1.0,145.0,,0.0,2.0,125.0,0.0,0.0,2.0,,3.0,2,Switzerland,processed.switzerland.data,114,1.0
+68.0,1.0,4.0,135.0,,0.0,1.0,120.0,1.0,0.0,1.0,,7.0,3,Switzerland,processed.switzerland.data,115,1.0
+68.0,1.0,4.0,145.0,,,0.0,136.0,0.0,1.8,1.0,,,1,Switzerland,processed.switzerland.data,116,1.0
+69.0,1.0,4.0,135.0,,0.0,0.0,130.0,0.0,0.0,2.0,,6.0,1,Switzerland,processed.switzerland.data,117,1.0
+69.0,1.0,4.0,,,0.0,1.0,,,,,,7.0,3,Switzerland,processed.switzerland.data,118,1.0
+70.0,1.0,4.0,115.0,,0.0,1.0,92.0,1.0,0.0,2.0,,7.0,1,Switzerland,processed.switzerland.data,119,1.0
+70.0,1.0,4.0,140.0,,1.0,0.0,157.0,1.0,2.0,2.0,,7.0,3,Switzerland,processed.switzerland.data,120,1.0
+72.0,1.0,3.0,160.0,,,2.0,114.0,0.0,1.6,2.0,2.0,,0,Switzerland,processed.switzerland.data,121,0.0
+73.0,0.0,3.0,160.0,,0.0,1.0,121.0,0.0,0.0,1.0,,3.0,1,Switzerland,processed.switzerland.data,122,1.0
+74.0,1.0,2.0,145.0,,,1.0,123.0,0.0,1.3,1.0,,,1,Switzerland,processed.switzerland.data,123,1.0
+63.0,1.0,4.0,140.0,260.0,0.0,1.0,112.0,1.0,3.0,2.0,,,2,VA Long Beach,processed.va.data,1,1.0
+44.0,1.0,4.0,130.0,209.0,0.0,1.0,127.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,2,0.0
+60.0,1.0,4.0,132.0,218.0,0.0,1.0,140.0,1.0,1.5,3.0,,,2,VA Long Beach,processed.va.data,3,1.0
+55.0,1.0,4.0,142.0,228.0,0.0,1.0,149.0,1.0,2.5,1.0,,,1,VA Long Beach,processed.va.data,4,1.0
+66.0,1.0,3.0,110.0,213.0,1.0,2.0,99.0,1.0,1.3,2.0,,,0,VA Long Beach,processed.va.data,5,0.0
+66.0,1.0,3.0,120.0,,0.0,1.0,120.0,0.0,-0.5,1.0,,,0,VA Long Beach,processed.va.data,6,0.0
+65.0,1.0,4.0,150.0,236.0,1.0,1.0,105.0,1.0,0.0,,,,3,VA Long Beach,processed.va.data,7,1.0
+60.0,1.0,3.0,180.0,,0.0,1.0,140.0,1.0,1.5,2.0,,,0,VA Long Beach,processed.va.data,8,0.0
+60.0,1.0,3.0,120.0,,,0.0,141.0,1.0,2.0,1.0,,,3,VA Long Beach,processed.va.data,9,1.0
+60.0,1.0,2.0,160.0,267.0,1.0,1.0,157.0,0.0,0.5,2.0,,,1,VA Long Beach,processed.va.data,10,1.0
+56.0,1.0,2.0,126.0,166.0,0.0,1.0,140.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,11,0.0
+59.0,1.0,4.0,140.0,,0.0,1.0,117.0,1.0,1.0,2.0,,,1,VA Long Beach,processed.va.data,12,1.0
+62.0,1.0,4.0,110.0,,0.0,0.0,120.0,1.0,0.5,2.0,,3.0,1,VA Long Beach,processed.va.data,13,1.0
+63.0,1.0,3.0,,,0.0,2.0,,,,,,,1,VA Long Beach,processed.va.data,14,1.0
+57.0,1.0,4.0,128.0,,1.0,1.0,148.0,1.0,1.0,2.0,,,1,VA Long Beach,processed.va.data,15,1.0
+62.0,1.0,4.0,120.0,220.0,0.0,1.0,86.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,16,0.0
+63.0,1.0,4.0,170.0,177.0,0.0,0.0,84.0,1.0,2.5,3.0,,,4,VA Long Beach,processed.va.data,17,1.0
+46.0,1.0,4.0,110.0,236.0,0.0,0.0,125.0,1.0,2.0,2.0,,,1,VA Long Beach,processed.va.data,18,1.0
+63.0,1.0,4.0,126.0,,0.0,1.0,120.0,0.0,1.5,3.0,,,0,VA Long Beach,processed.va.data,19,0.0
+60.0,1.0,4.0,152.0,,0.0,1.0,118.0,1.0,0.0,,,7.0,0,VA Long Beach,processed.va.data,20,0.0
+58.0,1.0,4.0,116.0,,0.0,0.0,124.0,0.0,1.0,1.0,,,2,VA Long Beach,processed.va.data,21,1.0
+64.0,1.0,4.0,120.0,,1.0,1.0,106.0,0.0,2.0,2.0,,,1,VA Long Beach,processed.va.data,22,1.0
+63.0,1.0,3.0,130.0,,0.0,1.0,111.0,1.0,0.0,,,,3,VA Long Beach,processed.va.data,23,1.0
+74.0,1.0,3.0,,,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,24,0.0
+52.0,1.0,3.0,128.0,,0.0,1.0,180.0,0.0,3.0,1.0,,,2,VA Long Beach,processed.va.data,25,1.0
+69.0,1.0,4.0,130.0,,1.0,1.0,129.0,0.0,1.0,2.0,,6.0,2,VA Long Beach,processed.va.data,26,1.0
+51.0,1.0,4.0,,,1.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,27,1.0
+60.0,1.0,4.0,130.0,186.0,1.0,1.0,140.0,1.0,0.5,2.0,,,1,VA Long Beach,processed.va.data,28,1.0
+56.0,1.0,4.0,120.0,100.0,0.0,0.0,120.0,1.0,1.5,2.0,0.0,7.0,1,VA Long Beach,processed.va.data,29,1.0
+55.0,1.0,3.0,,228.0,0.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,30,1.0
+54.0,1.0,4.0,,,0.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,31,1.0
+77.0,1.0,4.0,124.0,171.0,0.0,1.0,110.0,1.0,2.0,1.0,,,3,VA Long Beach,processed.va.data,32,1.0
+63.0,1.0,4.0,160.0,230.0,1.0,0.0,105.0,1.0,1.0,2.0,,,3,VA Long Beach,processed.va.data,33,1.0
+55.0,1.0,3.0,,,0.0,0.0,155.0,0.0,1.5,2.0,,,3,VA Long Beach,processed.va.data,34,1.0
+52.0,1.0,3.0,122.0,,0.0,0.0,110.0,1.0,2.0,3.0,,,2,VA Long Beach,processed.va.data,35,1.0
+64.0,1.0,4.0,144.0,,0.0,1.0,122.0,1.0,1.0,2.0,,,3,VA Long Beach,processed.va.data,36,1.0
+60.0,1.0,4.0,,281.0,0.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,37,1.0
+60.0,1.0,4.0,120.0,,0.0,0.0,133.0,1.0,2.0,1.0,,7.0,0,VA Long Beach,processed.va.data,38,0.0
+58.0,1.0,4.0,,203.0,1.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,39,1.0
+59.0,1.0,4.0,154.0,,0.0,1.0,131.0,1.0,1.5,,0.0,,0,VA Long Beach,processed.va.data,40,0.0
+61.0,1.0,3.0,120.0,,0.0,0.0,80.0,1.0,0.0,2.0,,,3,VA Long Beach,processed.va.data,41,1.0
+40.0,1.0,4.0,125.0,,1.0,0.0,165.0,0.0,0.0,,,7.0,1,VA Long Beach,processed.va.data,42,1.0
+61.0,1.0,4.0,,,1.0,1.0,86.0,0.0,1.5,2.0,,7.0,3,VA Long Beach,processed.va.data,43,1.0
+41.0,1.0,4.0,104.0,,0.0,1.0,111.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,44,0.0
+57.0,1.0,4.0,,277.0,1.0,1.0,,,,,,,4,VA Long Beach,processed.va.data,45,1.0
+63.0,1.0,4.0,136.0,,0.0,0.0,84.0,1.0,0.0,,,7.0,2,VA Long Beach,processed.va.data,46,1.0
+59.0,1.0,4.0,122.0,233.0,0.0,0.0,117.0,1.0,1.3,3.0,,,1,VA Long Beach,processed.va.data,47,1.0
+51.0,1.0,4.0,128.0,,0.0,0.0,107.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,48,0.0
+59.0,1.0,3.0,,,0.0,0.0,128.0,1.0,2.0,3.0,,,2,VA Long Beach,processed.va.data,49,1.0
+42.0,1.0,3.0,134.0,240.0,,0.0,160.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,50,0.0
+55.0,1.0,3.0,120.0,,0.0,1.0,125.0,1.0,2.5,2.0,,7.0,1,VA Long Beach,processed.va.data,51,1.0
+63.0,0.0,2.0,,,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,52,0.0
+62.0,1.0,4.0,152.0,153.0,0.0,1.0,97.0,1.0,1.6,1.0,,7.0,2,VA Long Beach,processed.va.data,53,1.0
+56.0,1.0,2.0,124.0,224.0,1.0,0.0,161.0,0.0,2.0,2.0,,,0,VA Long Beach,processed.va.data,54,0.0
+53.0,1.0,4.0,126.0,,0.0,0.0,106.0,0.0,0.0,,,,1,VA Long Beach,processed.va.data,55,1.0
+68.0,1.0,4.0,138.0,,0.0,0.0,130.0,1.0,3.0,2.0,,,2,VA Long Beach,processed.va.data,56,1.0
+53.0,1.0,4.0,154.0,,,1.0,140.0,1.0,1.5,2.0,,,2,VA Long Beach,processed.va.data,57,1.0
+60.0,1.0,3.0,,316.0,1.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,58,1.0
+62.0,1.0,2.0,,,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,59,0.0
+59.0,1.0,4.0,178.0,,1.0,2.0,120.0,1.0,0.0,,,7.0,1,VA Long Beach,processed.va.data,60,1.0
+51.0,1.0,4.0,,218.0,1.0,2.0,,,,,,,0,VA Long Beach,processed.va.data,61,0.0
+61.0,1.0,4.0,110.0,,,0.0,108.0,1.0,2.0,3.0,,,2,VA Long Beach,processed.va.data,62,1.0
+57.0,1.0,4.0,130.0,311.0,,1.0,148.0,1.0,2.0,2.0,,,1,VA Long Beach,processed.va.data,63,1.0
+56.0,1.0,3.0,170.0,,0.0,2.0,123.0,1.0,2.5,,,,4,VA Long Beach,processed.va.data,64,1.0
+58.0,1.0,2.0,126.0,,1.0,0.0,110.0,1.0,2.0,2.0,,,2,VA Long Beach,processed.va.data,65,1.0
+69.0,1.0,3.0,140.0,,,1.0,118.0,0.0,2.5,3.0,,,2,VA Long Beach,processed.va.data,66,1.0
+67.0,1.0,1.0,142.0,270.0,1.0,0.0,125.0,0.0,2.5,1.0,,,3,VA Long Beach,processed.va.data,67,1.0
+58.0,1.0,4.0,120.0,,0.0,2.0,106.0,1.0,1.5,3.0,,7.0,1,VA Long Beach,processed.va.data,68,1.0
+65.0,1.0,4.0,,,0.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,69,1.0
+63.0,1.0,2.0,,217.0,1.0,1.0,,,,,,,1,VA Long Beach,processed.va.data,70,1.0
+55.0,1.0,2.0,110.0,214.0,1.0,1.0,180.0,0.0,,,,,0,VA Long Beach,processed.va.data,71,0.0
+57.0,1.0,4.0,140.0,214.0,0.0,1.0,144.0,1.0,2.0,2.0,,6.0,2,VA Long Beach,processed.va.data,72,1.0
+65.0,1.0,1.0,,252.0,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,73,0.0
+54.0,1.0,4.0,136.0,220.0,0.0,0.0,140.0,1.0,3.0,2.0,,,3,VA Long Beach,processed.va.data,74,1.0
+72.0,1.0,3.0,120.0,214.0,0.0,0.0,102.0,1.0,1.0,2.0,,,3,VA Long Beach,processed.va.data,75,1.0
+75.0,1.0,4.0,170.0,203.0,1.0,1.0,108.0,0.0,0.0,,,7.0,1,VA Long Beach,processed.va.data,76,1.0
+49.0,1.0,1.0,130.0,,0.0,1.0,145.0,0.0,3.0,2.0,,,2,VA Long Beach,processed.va.data,77,1.0
+51.0,1.0,3.0,,339.0,0.0,0.0,,,,,,,3,VA Long Beach,processed.va.data,78,1.0
+60.0,1.0,4.0,142.0,216.0,0.0,0.0,110.0,1.0,2.5,2.0,,,2,VA Long Beach,processed.va.data,79,1.0
+64.0,0.0,4.0,142.0,276.0,0.0,0.0,140.0,1.0,1.0,2.0,,7.0,1,VA Long Beach,processed.va.data,80,1.0
+58.0,1.0,4.0,132.0,458.0,1.0,0.0,69.0,0.0,1.0,3.0,,,0,VA Long Beach,processed.va.data,81,0.0
+61.0,1.0,4.0,146.0,241.0,0.0,0.0,148.0,1.0,3.0,3.0,,,2,VA Long Beach,processed.va.data,82,1.0
+67.0,1.0,4.0,160.0,384.0,1.0,1.0,130.0,1.0,0.0,2.0,,,2,VA Long Beach,processed.va.data,83,1.0
+62.0,1.0,4.0,135.0,297.0,0.0,0.0,130.0,1.0,1.0,2.0,,,2,VA Long Beach,processed.va.data,84,1.0
+65.0,1.0,4.0,136.0,248.0,0.0,0.0,140.0,1.0,4.0,3.0,,,4,VA Long Beach,processed.va.data,85,1.0
+63.0,1.0,4.0,130.0,308.0,0.0,0.0,138.0,1.0,2.0,2.0,,,2,VA Long Beach,processed.va.data,86,1.0
+69.0,1.0,4.0,140.0,208.0,0.0,1.0,140.0,1.0,2.0,,,,3,VA Long Beach,processed.va.data,87,1.0
+51.0,1.0,4.0,,227.0,1.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,88,0.0
+62.0,1.0,4.0,158.0,210.0,1.0,0.0,112.0,1.0,3.0,3.0,,,1,VA Long Beach,processed.va.data,89,1.0
+55.0,1.0,3.0,,245.0,1.0,1.0,,,,,,,1,VA Long Beach,processed.va.data,90,1.0
+75.0,1.0,4.0,136.0,225.0,0.0,0.0,112.0,1.0,3.0,2.0,,,3,VA Long Beach,processed.va.data,91,1.0
+40.0,1.0,3.0,106.0,240.0,0.0,0.0,80.0,1.0,0.0,,,7.0,0,VA Long Beach,processed.va.data,92,0.0
+67.0,1.0,4.0,120.0,,1.0,0.0,150.0,0.0,1.5,3.0,,,3,VA Long Beach,processed.va.data,93,1.0
+58.0,1.0,4.0,110.0,198.0,0.0,0.0,110.0,0.0,0.0,,,,1,VA Long Beach,processed.va.data,94,1.0
+60.0,1.0,4.0,,195.0,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,95,0.0
+63.0,1.0,4.0,160.0,267.0,1.0,1.0,88.0,1.0,2.0,,,,3,VA Long Beach,processed.va.data,96,1.0
+35.0,1.0,3.0,,161.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,97,0.0
+62.0,1.0,1.0,112.0,258.0,0.0,1.0,150.0,1.0,,,,,1,VA Long Beach,processed.va.data,98,1.0
+43.0,1.0,4.0,122.0,,0.0,0.0,120.0,0.0,0.5,1.0,,,1,VA Long Beach,processed.va.data,99,1.0
+63.0,1.0,3.0,130.0,,1.0,1.0,160.0,0.0,3.0,2.0,,,0,VA Long Beach,processed.va.data,100,0.0
+68.0,1.0,3.0,150.0,195.0,1.0,0.0,132.0,0.0,0.0,,,6.0,1,VA Long Beach,processed.va.data,101,1.0
+65.0,1.0,4.0,150.0,235.0,0.0,0.0,120.0,1.0,1.5,2.0,,,3,VA Long Beach,processed.va.data,102,1.0
+48.0,1.0,3.0,102.0,,,1.0,110.0,1.0,1.0,3.0,,,1,VA Long Beach,processed.va.data,103,1.0
+63.0,1.0,4.0,96.0,305.0,0.0,1.0,121.0,1.0,1.0,1.0,,,1,VA Long Beach,processed.va.data,104,1.0
+64.0,1.0,4.0,130.0,223.0,0.0,1.0,128.0,0.0,0.5,2.0,,,0,VA Long Beach,processed.va.data,105,0.0
+61.0,1.0,4.0,120.0,282.0,0.0,1.0,135.0,1.0,4.0,3.0,,6.0,3,VA Long Beach,processed.va.data,106,1.0
+50.0,1.0,4.0,144.0,349.0,0.0,2.0,120.0,1.0,1.0,1.0,,7.0,1,VA Long Beach,processed.va.data,107,1.0
+59.0,1.0,4.0,124.0,,0.0,0.0,117.0,1.0,1.0,2.0,,,1,VA Long Beach,processed.va.data,108,1.0
+55.0,1.0,4.0,150.0,160.0,0.0,1.0,150.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,109,0.0
+45.0,1.0,3.0,,236.0,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,110,0.0
+65.0,1.0,4.0,,312.0,0.0,2.0,,,,,,,3,VA Long Beach,processed.va.data,111,1.0
+61.0,1.0,2.0,,283.0,0.0,0.0,,,,,,,0,VA Long Beach,processed.va.data,112,0.0
+49.0,1.0,3.0,,142.0,0.0,0.0,,,,,,,3,VA Long Beach,processed.va.data,113,1.0
+72.0,1.0,4.0,,211.0,0.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,114,1.0
+50.0,1.0,4.0,,218.0,0.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,115,1.0
+64.0,1.0,4.0,,306.0,1.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,116,1.0
+55.0,1.0,4.0,116.0,186.0,1.0,1.0,102.0,0.0,0.0,,,,2,VA Long Beach,processed.va.data,117,1.0
+63.0,1.0,4.0,110.0,252.0,0.0,1.0,140.0,1.0,2.0,2.0,,,2,VA Long Beach,processed.va.data,118,1.0
+59.0,1.0,4.0,125.0,222.0,0.0,0.0,135.0,1.0,2.5,3.0,,,3,VA Long Beach,processed.va.data,119,1.0
+56.0,1.0,4.0,,,0.0,2.0,,,,,,,1,VA Long Beach,processed.va.data,120,1.0
+62.0,1.0,3.0,,,1.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,121,1.0
+74.0,1.0,4.0,150.0,258.0,1.0,1.0,130.0,1.0,4.0,3.0,,,3,VA Long Beach,processed.va.data,122,1.0
+54.0,1.0,4.0,130.0,202.0,1.0,0.0,112.0,1.0,2.0,2.0,,,1,VA Long Beach,processed.va.data,123,1.0
+57.0,1.0,4.0,110.0,197.0,0.0,2.0,100.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,124,0.0
+62.0,1.0,3.0,,204.0,0.0,1.0,,,,,,,1,VA Long Beach,processed.va.data,125,1.0
+76.0,1.0,3.0,104.0,,0.0,2.0,120.0,0.0,3.5,3.0,,,4,VA Long Beach,processed.va.data,126,1.0
+54.0,0.0,4.0,138.0,274.0,0.0,0.0,105.0,1.0,1.5,2.0,,,1,VA Long Beach,processed.va.data,127,1.0
+70.0,1.0,4.0,170.0,192.0,0.0,1.0,129.0,1.0,3.0,3.0,,,2,VA Long Beach,processed.va.data,128,1.0
+61.0,0.0,2.0,140.0,298.0,1.0,0.0,120.0,1.0,0.0,,,7.0,0,VA Long Beach,processed.va.data,129,0.0
+48.0,1.0,4.0,,272.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,130,0.0
+48.0,1.0,3.0,132.0,220.0,1.0,1.0,162.0,0.0,0.0,,,6.0,1,VA Long Beach,processed.va.data,131,1.0
+61.0,1.0,1.0,142.0,200.0,1.0,1.0,100.0,0.0,1.5,3.0,,,3,VA Long Beach,processed.va.data,132,1.0
+66.0,1.0,4.0,112.0,261.0,0.0,0.0,140.0,0.0,1.5,1.0,,,1,VA Long Beach,processed.va.data,133,1.0
+68.0,1.0,1.0,,181.0,1.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,134,0.0
+55.0,1.0,4.0,172.0,260.0,0.0,0.0,73.0,0.0,2.0,,,,3,VA Long Beach,processed.va.data,135,1.0
+62.0,1.0,3.0,120.0,220.0,0.0,2.0,86.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,136,0.0
+71.0,1.0,3.0,,221.0,0.0,0.0,,,,,,,3,VA Long Beach,processed.va.data,137,1.0
+74.0,1.0,1.0,,216.0,1.0,0.0,,,,,,,3,VA Long Beach,processed.va.data,138,1.0
+53.0,1.0,3.0,155.0,175.0,1.0,1.0,160.0,0.0,,,,6.0,0,VA Long Beach,processed.va.data,139,0.0
+58.0,1.0,3.0,150.0,219.0,0.0,1.0,118.0,1.0,0.0,,,,2,VA Long Beach,processed.va.data,140,1.0
+75.0,1.0,4.0,160.0,310.0,1.0,0.0,112.0,1.0,2.0,3.0,,7.0,0,VA Long Beach,processed.va.data,141,0.0
+56.0,1.0,3.0,,208.0,1.0,1.0,,,,,,,4,VA Long Beach,processed.va.data,142,1.0
+58.0,1.0,3.0,,232.0,0.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,143,1.0
+64.0,1.0,4.0,134.0,273.0,0.0,0.0,102.0,1.0,4.0,3.0,,,4,VA Long Beach,processed.va.data,144,1.0
+54.0,1.0,3.0,,203.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,145,0.0
+54.0,1.0,2.0,,182.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,146,0.0
+59.0,1.0,4.0,140.0,274.0,0.0,0.0,154.0,1.0,2.0,2.0,,,0,VA Long Beach,processed.va.data,147,0.0
+55.0,1.0,4.0,,204.0,1.0,1.0,,,,,,,1,VA Long Beach,processed.va.data,148,1.0
+57.0,1.0,4.0,144.0,270.0,1.0,1.0,160.0,1.0,2.0,2.0,,,3,VA Long Beach,processed.va.data,149,1.0
+61.0,1.0,4.0,,292.0,0.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,150,1.0
+41.0,1.0,4.0,150.0,171.0,0.0,0.0,128.0,1.0,1.5,2.0,,,0,VA Long Beach,processed.va.data,151,0.0
+71.0,1.0,4.0,130.0,221.0,0.0,1.0,115.0,1.0,0.0,,,,3,VA Long Beach,processed.va.data,152,1.0
+38.0,1.0,4.0,110.0,289.0,0.0,0.0,105.0,1.0,1.5,3.0,,,1,VA Long Beach,processed.va.data,153,1.0
+55.0,1.0,4.0,158.0,217.0,0.0,0.0,110.0,1.0,2.5,2.0,,,1,VA Long Beach,processed.va.data,154,1.0
+56.0,1.0,4.0,128.0,223.0,0.0,1.0,119.0,1.0,2.0,3.0,,,2,VA Long Beach,processed.va.data,155,1.0
+69.0,1.0,4.0,,,1.0,0.0,,,,,,,2,VA Long Beach,processed.va.data,156,1.0
+64.0,1.0,4.0,150.0,193.0,0.0,1.0,135.0,1.0,0.5,2.0,,,2,VA Long Beach,processed.va.data,157,1.0
+72.0,1.0,4.0,160.0,,1.0,2.0,130.0,0.0,1.5,,,,2,VA Long Beach,processed.va.data,158,1.0
+69.0,1.0,4.0,,210.0,1.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,159,1.0
+56.0,1.0,4.0,,282.0,1.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,160,1.0
+62.0,1.0,4.0,,170.0,0.0,1.0,120.0,1.0,3.0,,,,4,VA Long Beach,processed.va.data,161,1.0
+67.0,1.0,4.0,,369.0,0.0,0.0,,,,,,,3,VA Long Beach,processed.va.data,162,1.0
+57.0,1.0,4.0,156.0,173.0,0.0,2.0,119.0,1.0,3.0,3.0,,,3,VA Long Beach,processed.va.data,163,1.0
+69.0,1.0,4.0,,289.0,1.0,1.0,,,,,,,3,VA Long Beach,processed.va.data,164,1.0
+51.0,1.0,4.0,,,1.0,2.0,,,,,,7.0,1,VA Long Beach,processed.va.data,165,1.0
+48.0,1.0,4.0,140.0,,0.0,0.0,159.0,1.0,1.5,1.0,,,3,VA Long Beach,processed.va.data,166,1.0
+69.0,1.0,4.0,122.0,216.0,1.0,2.0,84.0,1.0,0.0,,,7.0,2,VA Long Beach,processed.va.data,167,1.0
+69.0,1.0,3.0,,271.0,0.0,2.0,,,,,,,0,VA Long Beach,processed.va.data,168,0.0
+64.0,1.0,4.0,,244.0,1.0,1.0,,,,,,,2,VA Long Beach,processed.va.data,169,1.0
+57.0,1.0,2.0,180.0,285.0,1.0,1.0,120.0,0.0,0.8,,,,1,VA Long Beach,processed.va.data,170,1.0
+53.0,1.0,4.0,124.0,243.0,0.0,0.0,122.0,1.0,2.0,2.0,,7.0,1,VA Long Beach,processed.va.data,171,1.0
+37.0,1.0,3.0,118.0,240.0,0.0,2.0,165.0,0.0,1.0,2.0,,3.0,0,VA Long Beach,processed.va.data,172,0.0
+67.0,1.0,4.0,140.0,219.0,0.0,1.0,122.0,1.0,2.0,2.0,,7.0,3,VA Long Beach,processed.va.data,173,1.0
+74.0,1.0,3.0,140.0,237.0,1.0,0.0,94.0,0.0,0.0,,,,1,VA Long Beach,processed.va.data,174,1.0
+63.0,1.0,2.0,,165.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,175,0.0
+58.0,1.0,4.0,100.0,213.0,0.0,1.0,110.0,0.0,0.0,,,,0,VA Long Beach,processed.va.data,176,0.0
+61.0,1.0,4.0,190.0,287.0,1.0,2.0,150.0,1.0,2.0,3.0,,,4,VA Long Beach,processed.va.data,177,1.0
+64.0,1.0,4.0,130.0,258.0,1.0,2.0,130.0,0.0,0.0,,,6.0,2,VA Long Beach,processed.va.data,178,1.0
+58.0,1.0,4.0,160.0,256.0,1.0,2.0,113.0,1.0,1.0,1.0,,,3,VA Long Beach,processed.va.data,179,1.0
+60.0,1.0,4.0,130.0,186.0,1.0,2.0,140.0,1.0,0.5,2.0,,,1,VA Long Beach,processed.va.data,180,1.0
+57.0,1.0,4.0,122.0,264.0,0.0,2.0,100.0,0.0,0.0,,,,1,VA Long Beach,processed.va.data,181,1.0
+55.0,1.0,3.0,,,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,182,0.0
+55.0,1.0,4.0,120.0,226.0,0.0,2.0,127.0,1.0,1.7,3.0,,7.0,1,VA Long Beach,processed.va.data,183,1.0
+56.0,1.0,4.0,130.0,203.0,1.0,0.0,98.0,0.0,1.5,2.0,,7.0,1,VA Long Beach,processed.va.data,184,1.0
+57.0,1.0,4.0,130.0,207.0,0.0,1.0,96.0,1.0,1.0,2.0,,,0,VA Long Beach,processed.va.data,185,0.0
+61.0,1.0,3.0,,284.0,0.0,0.0,,,,,,,1,VA Long Beach,processed.va.data,186,1.0
+61.0,1.0,3.0,120.0,337.0,0.0,0.0,98.0,1.0,0.0,,,,3,VA Long Beach,processed.va.data,187,1.0
+58.0,1.0,3.0,150.0,219.0,0.0,1.0,118.0,1.0,0.0,,,,2,VA Long Beach,processed.va.data,188,1.0
+74.0,1.0,4.0,155.0,310.0,0.0,0.0,112.0,1.0,1.5,3.0,,,2,VA Long Beach,processed.va.data,189,1.0
+68.0,1.0,3.0,134.0,254.0,1.0,0.0,151.0,1.0,0.0,,,3.0,0,VA Long Beach,processed.va.data,190,0.0
+51.0,0.0,4.0,114.0,258.0,1.0,2.0,96.0,0.0,1.0,1.0,,,0,VA Long Beach,processed.va.data,191,0.0
+62.0,1.0,4.0,160.0,254.0,1.0,1.0,108.0,1.0,3.0,2.0,,,4,VA Long Beach,processed.va.data,192,1.0
+53.0,1.0,4.0,144.0,300.0,1.0,1.0,128.0,1.0,1.5,2.0,,,3,VA Long Beach,processed.va.data,193,1.0
+62.0,1.0,4.0,158.0,170.0,0.0,1.0,138.0,1.0,0.0,,,,1,VA Long Beach,processed.va.data,194,1.0
+46.0,1.0,4.0,134.0,310.0,0.0,0.0,126.0,0.0,0.0,,,3.0,2,VA Long Beach,processed.va.data,195,1.0
+54.0,0.0,4.0,127.0,333.0,1.0,1.0,154.0,0.0,0.0,,,,1,VA Long Beach,processed.va.data,196,1.0
+62.0,1.0,1.0,,139.0,0.0,1.0,,,,,,,0,VA Long Beach,processed.va.data,197,0.0
+55.0,1.0,4.0,122.0,223.0,1.0,1.0,100.0,0.0,0.0,,,6.0,2,VA Long Beach,processed.va.data,198,1.0
+58.0,1.0,4.0,,385.0,1.0,2.0,,,,,,,0,VA Long Beach,processed.va.data,199,0.0
+62.0,1.0,2.0,120.0,254.0,0.0,2.0,93.0,1.0,0.0,,,,1,VA Long Beach,processed.va.data,200,1.0
