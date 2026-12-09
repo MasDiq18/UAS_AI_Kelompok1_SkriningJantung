@@ -1,0 +1,5 @@
+scenario,model,best_cv_roc_auc_mean,best_cv_roc_auc_std,best_parameters
+Skrining,Random Forest,0.855342,0.033264,
+Skrining,Gradient Boosting,0.852036,0.032110,
+Klinis penuh,Random Forest,0.898600,0.020119,
+Klinis penuh,Gradient Boosting,0.895069,0.021141,
